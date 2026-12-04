@@ -1,0 +1,273 @@
+{
+ "format": "qudit-msd-prior-art 1",
+ "read_on": "2026-12-04",
+ "paper": {
+  "arxiv": "2510.10852v1",
+  "title": "Sublogarithmic Distillation in all Prime Dimensions using Punctured Reed-Muller Codes",
+  "authors": "Tanay Saha and Shiroman Prakash",
+  "listed": "arXiv:2510.10852v1 [quant-ph] 12 Oct 2025",
+  "pdf_sha256": "6857065a65fd9029b9205b826f4fc0717f1007b433ac8cbf803ca33f08dbbaf1",
+  "definition_1": "classical triorthogonal space: all triple products and all pair products of its words sum to zero modulo p",
+  "distance": "Section 2: for non-degenerate G_0 and G' the distance is d(G_0^perp); Theorem 3: it equals the distance of the punctured Reed-Muller code of degree m(p-1)-r-1",
+  "equation_38": "output error of output qudit i is A_d^(i) / ((p-1) p^(d-1)) times the d-th power of the input error",
+  "table_3": [
+   {
+    "p": 3,
+    "m": 4,
+    "n": 80,
+    "k": 1,
+    "d": 5,
+    "A_d": 2080,
+    "gamma_printed": "2.72"
+   },
+   {
+    "p": 3,
+    "m": 4,
+    "n": 79,
+    "k": 2,
+    "d": 4,
+    "A_d": 130,
+    "gamma_printed": "2.65"
+   },
+   {
+    "p": 3,
+    "m": 4,
+    "n": 72,
+    "k": 9,
+    "d": 3,
+    "A_d": 648,
+    "gamma_printed": "1.89"
+   },
+   {
+    "p": 3,
+    "m": 5,
+    "n": 230,
+    "k": 13,
+    "d": 6,
+    "A_d": 572,
+    "gamma_printed": "1.60"
+   },
+   {
+    "p": 3,
+    "m": 5,
+    "n": 215,
+    "k": 28,
+    "d": 5,
+    "A_d": 1104,
+    "gamma_printed": "1.27"
+   },
+   {
+    "p": 3,
+    "m": 5,
+    "n": 206,
+    "k": 37,
+    "d": 4,
+    "A_d": 880,
+    "gamma_printed": "1.24"
+   },
+   {
+    "p": 3,
+    "m": 5,
+    "n": 200,
+    "k": 43,
+    "d": 3,
+    "A_d": 1700,
+    "gamma_printed": "1.40"
+   },
+   {
+    "p": 3,
+    "m": 6,
+    "n": 690,
+    "k": 39,
+    "d": 5,
+    "A_d": 1128,
+    "gamma_printed": "1.79"
+   },
+   {
+    "p": 3,
+    "m": 6,
+    "n": 667,
+    "k": 62,
+    "d": 4,
+    "A_d": 3972,
+    "gamma_printed": "1.71"
+   },
+   {
+    "p": 5,
+    "m": 2,
+    "n": 24,
+    "k": 1,
+    "d": 3,
+    "A_d": 96,
+    "gamma_printed": "2.89"
+   },
+   {
+    "p": 5,
+    "m": 2,
+    "n": 20,
+    "k": 5,
+    "d": 2,
+    "A_d": 760,
+    "gamma_printed": "2"
+   },
+   {
+    "p": 5,
+    "m": 3,
+    "n": 124,
+    "k": 1,
+    "d": 4,
+    "A_d": 124,
+    "gamma_printed": "3.48"
+   },
+   {
+    "p": 5,
+    "m": 3,
+    "n": 112,
+    "k": 13,
+    "d": 3,
+    "A_d": 512,
+    "gamma_printed": "1.96"
+   },
+   {
+    "p": 5,
+    "m": 4,
+    "n": 519,
+    "k": 106,
+    "d": 5,
+    "A_d": 2180,
+    "gamma_printed": "0.99"
+   }
+  ],
+  "table_3_caption": "Parameters of some triorthogonal codes obtained from punctured Reed-Muller spaces RM_p(r_max, m) for p = 3 (left) and p = 5 (right). These codes were found by searching over randomly chosen puncture locations, and are not claimed to be optimal.",
+  "appendix_c": [
+   {
+    "code": "[[72,9,3]]_3",
+    "equation": 70,
+    "columns": [12, 29, 34, 36, 53, 57, 63, 67, 75]
+   },
+   {
+    "code": "[[230,13,6]]_3",
+    "equation": 71,
+    "columns": [43, 51, 74, 110, 140, 146, 147, 153, 180, 190, 198, 200, 228]
+   },
+   {
+    "code": "[[215,28,5]]_3",
+    "equation": 72,
+    "columns": [4, 11, 38, 41, 43, 51, 52, 54, 57, 59, 67, 74, 77, 88, 110, 140, 146, 147, 153, 180, 183, 190, 191, 198, 200, 206, 222, 228]
+   },
+   {
+    "code": "[[206,37,4]]_3",
+    "equation": 73,
+    "columns": [5, 10, 13, 15, 23, 25, 37, 51, 55, 58, 62, 67, 78, 80, 85, 86, 93, 94, 95, 110, 113, 123, 137, 142, 146, 155, 166, 169, 180, 181, 182, 199, 203, 207, 208, 223, 228]
+   },
+   {
+    "code": "[[200,43,3]]_3",
+    "equation": 74,
+    "columns": [5, 10, 13, 15, 23, 25, 27, 37, 51, 55, 58, 62, 67, 78, 80, 85, 86, 93, 94, 95, 110, 113, 114, 123, 137, 142, 146, 147, 155, 166, 169, 180, 181, 182, 199, 201, 203, 207, 208, 215, 218, 223, 228]
+   },
+   {
+    "code": "[[690,39,5]]_3",
+    "equation": 75,
+    "columns": [32, 35, 46, 71, 75, 92, 117, 144, 146, 170, 181, 198, 205, 247, 255, 256, 261, 266, 277, 289, 303, 305, 330, 361, 372, 417, 424, 442, 477, 515, 527, 535, 557, 593, 605, 679, 713, 718, 729]
+   },
+   {
+    "code": "[[667,62,4]]_3",
+    "equation": 76,
+    "columns": [9, 18, 32, 35, 46, 71, 75, 85, 92, 93, 117, 144, 146, 153, 166, 170, 174, 181, 198, 205, 238, 239, 247, 255, 256, 261, 266, 277, 289, 297, 303, 305, 312, 330, 347, 361, 371, 372, 417, 424, 442, 445, 477, 494, 515, 521, 522, 527, 535, 544, 557, 585, 593, 605, 648, 654, 656, 679, 713, 715, 718, 729]
+   },
+   {
+    "code": "[[20,5,2]]_5",
+    "equation": 77,
+    "columns": [3, 6, 12, 16, 23]
+   },
+   {
+    "code": "[[112,13,3]]_5",
+    "equation": 78,
+    "columns": [13, 18, 29, 33, 34, 46, 47, 58, 61, 79, 91, 111, 124]
+   },
+   {
+    "code": "[[519,106,5]]_5",
+    "equation": 79,
+    "columns": [9, 16, 19, 21, 44, 51, 54, 94, 99, 101, 106, 111, 117, 118, 119, 127, 129, 137, 143, 144, 145, 146, 147, 148, 156, 169, 183, 197, 201, 204, 209, 220, 223, 234, 241, 256, 268, 270, 273, 275, 280, 282, 285, 293, 294, 296, 314, 321, 322, 325, 327, 341, 344, 353, 354, 357, 369, 376, 380, 408, 413, 423, 443, 447, 448, 451, 452, 462, 472, 474, 476, 480, 482, 490, 493, 494, 498, 504, 511, 512, 514, 519, 520, 524, 526, 529, 530, 532, 538, 545, 549, 552, 556, 560, 562, 568, 570, 577, 590, 595, 597, 601, 606, 609, 611, 617]
+   }
+  ]
+ },
+ "repository": {
+  "name": "hlammiv/qudit_msd_search",
+  "url": "https://github.com/hlammiv/qudit_msd_search",
+  "commit": "2e8f6dcd2c4608110c5c04ae6c83d03f5d06b1fd",
+  "commit_date": "2026-12-03T18:31:03Z",
+  "files": {
+   "RESULTS.md": "26729d155a1916539d7af3ee4b0472e1aa5a5b5a",
+   "QUTRIT_PARETO.md": "9cec9df0dea97e0114889a4e26c17af25919dc72",
+   "NEW_CODES.md": "961f5553668cf7792761e5ae46736dee31fdd86c",
+   "PERFORMANCE.md": "bcce7a95b75d765f38a4287efffa123dfacfc2e0",
+   "COVERAGE.md": "8276ae7037c3e80a5159f714c1ceef14028d6a77",
+   "flagship_p5_d5_Ad.json": "9cbfd41f8b6565f572d3426a56a7c6a7c0aa4f0b",
+   "p5_Ad_code.json": "6587dbce24321245c9c9ecc21afec7ce59af59a2"
+  },
+  "files_note": "git blob identifiers of the files as read at the commit above",
+  "best_per_prime": {
+   "5": {
+    "n": 519,
+    "k": 106,
+    "d": 5,
+    "gamma_printed": "0.987",
+    "A_d_paper_set": 2180,
+    "A_d_repository_set": 1904,
+    "where": "RESULTS.md, section 2, table 'Best certified code per prime'; flagship_p5_d5_Ad.json"
+   },
+   "3": {
+    "n": 206,
+    "k": 37,
+    "d": 4,
+    "gamma_printed": "1.239",
+    "A_d_paper_set": 880,
+    "A_d_repository_set": 572,
+    "where": "RESULTS.md, section 2; QUTRIT_PARETO.md"
+   }
+  },
+  "other_codes_named": {
+   "5": [
+    [112, 13, 3],
+    [124, 1, 4],
+    [519, 106, 5],
+    [555, 70, 3],
+    [590, 35, 6],
+    [610, 15, 9],
+    [620, 5, 12],
+    [624, 1, 14]
+   ],
+   "3": [
+    [196, 47, 2],
+    [200, 43, 3],
+    [202, 41, 3],
+    [203, 40, 3],
+    [204, 39, 3],
+    [206, 37, 4],
+    [214, 29, 4],
+    [215, 28, 4],
+    [215, 28, 5],
+    [217, 26, 4],
+    [223, 20, 5],
+    [230, 13, 6]
+   ],
+   "where": "every [[n,k,d]] with n + k = 625, 125 (p = 5) or 243 (p = 3) that occurs in the seven files listed under 'files'; in PERFORMANCE.md the p = 5 codes with d = 3, 6, 9, 12, 14 are labelled Manhattan",
+   "scope": "codes on RM_5(5,4), RM_5(3,3) and RM_3(3,5) only"
+  },
+  "statements": [
+   "RESULTS.md: 'p = 5 is the only p <= 13 crossing' of gamma = 1 in the Reed-Muller framework, with [[519,106,5]]_5 as the best certified ququint code",
+   "QUTRIT_PARETO.md: a qutrit code with gamma < 1 is described as out of reach at small sizes; [[206,37,4]]_3 is the lowest gamma listed"
+  ]
+ },
+ "related": {
+  "qutrit_distance_2_family": {
+   "arxiv": "2403.06228v3",
+   "title": "Low Overhead Qutrit Magic State Distillation",
+   "authors": "Shiroman Prakash and Tanay Saha",
+   "family": "[[9m - k, k, 2]]_3 for positive integers m and k <= 3m - 2 (abstract)",
+   "gamma": "for k = 3m - 2 the exponent is log_2(2 + 6 / (3m - 2)), which tends to 1 (abstract)",
+   "read_from": "arXiv abstract page, version 3 of 4 Jun 2025"
+  }
+ }
+}

@@ -1,0 +1,93 @@
+# Qudit Punctured Reed-Muller Magic-State Distillation Frontier
+
+Dual-engine exact-certified punctured Reed-Muller triorthogonal magic-state distillation (MSD) codes over $\mathbb{F}_5$ (ququints) and $\mathbb{F}_3$ (qutrits), together with exact reproductions of published comparison codes, negative controls, and standalone C11 + Python verification tooling.
+
+## Headline Certified Codes (11 New Punctured RM Codes)
+
+All 11 distances $d = d_Z = d(G_0^\perp)$ are certified exactly by two independently written C11 meet-in-the-middle engines (`scripts/qudit_msd/engine_hash.c` and `scripts/qudit_msd/engine_sort.c`, compiled with `-std=c11 -O3 -Wall -Wextra -Werror -fsanitize=undefined -fno-sanitize-recover=all -pthread`) plus exact integer $\mathbb{F}_p$ checks in Python (`src/qc_lab/msd/qudit_rm.py`). Overhead exponents $\gamma = \ln(n/k) / \ln(d)$ are computed via certified rational enclosures (`qc_lab.msd_uuv.gamma_interval`).
+
+### Ququints ($p = 5$: $\mathrm{RM}_5(5, 4)$ and $\mathrm{RM}_5(3, 3)$)
+
+| Certificate | Code | Space | $\gamma$ (exact lower) | $\gamma \le$ | $A_d$ | $d_X \ge$ | Largest prior published $k$ at $d \ge d_{\text{code}}$ (same space) |
+|---|---|---|---:|---:|---:|---:|---:|
+| `q5-526-99-7` | `[[526, 99, 7]]_5` | `RM_5(5,4)` | `0.8583034...` | `0.8584` | `5,700` | `7` | `15` |
+| `q5-527-98-7` | `[[527, 98, 7]]_5` | `RM_5(5,4)` | `0.8644967...` | `0.8645` | not counted (enum $\le 6$) | `7` | `15` |
+| `q5-522-103-6` | `[[522, 103, 6]]_5` | `RM_5(5,4)` | `0.9057792...` | `0.9058` | `6,620` | `6` | `35` |
+| `q5-525-100-6` | `[[525, 100, 6]]_5` | `RM_5(5,4)` | `0.9254747...` | `0.9255` | `188` | `6` | `35` |
+| `q5-518-107-5-a` | `[[518, 107, 5]]_5` | `RM_5(5,4)` | `0.9799361...` | `0.9800` | `10,332` | `5` | `106` |
+| `q5-518-107-5-b` | `[[518, 107, 5]]_5` | `RM_5(5,4)` | `0.9799361...` | `0.9800` | `10,124` | `5` | `106` |
+| `q5-111-14-3` | `[[111, 14, 3]]_5` | `RM_5(3,3)` | `1.8846256...` | `1.8847` | `1,080` | `36` | `13` |
+
+### Qutrits ($p = 3$: $\mathrm{RM}_3(3, 5)$)
+
+| Certificate | Code | Space | $\gamma$ (exact lower) | $\gamma \le$ | $A_d$ | $d_X \ge$ | Largest prior published $k$ at $d \ge d_{\text{code}}$ (same space) |
+|---|---|---|---:|---:|---:|---:|---:|
+| `q3-212-31-5` | `[[212, 31, 5]]_3` | `RM_3(3,5)` | `1.1945779...` | `1.1946` | `2,184` | `23` | `28` |
+| `q3-204-39-4` | `[[204, 39, 4]]_3` | `RM_3(3,5)` | `1.1935115...` | `1.1936` | `2,964` | `15` | `37` |
+| `q3-205-38-4` | `[[205, 38, 4]]_3` | `RM_3(3,5)` | `1.2157762...` | `1.2158` | `1,706` | `16` | `37` |
+| `q3-199-44-3` | `[[199, 44, 3]]_3` | `RM_3(3,5)` | `1.3736558...` | `1.3737` | `4,770` | `10` | `43` |
+
+Full parameter details, baseline reproductions (matching all 6 Table 3 codes of Saha-Prakash and the repository `[[519, 106, 5]]_5` set), negative controls, and puncture sets are documented in [`docs/qudit_msd_q5_q3_frontier_note.md`](docs/qudit_msd_q5_q3_frontier_note.md) and stored as machine-checkable JSON certificates under [`data/msd/qudit_q5_q3/`](data/msd/qudit_q5_q3/).
+
+## Literature Attribution and Exact Scope
+
+The triorthogonal punctured Reed-Muller construction, distance convention $d = d(G_0^\perp)$, and finite-length comparison codes are due to:
+
+- Tanay Saha and Shiroman Prakash, *"Sublogarithmic Distillation in all Prime Dimensions using Punctured Reed-Muller Codes"*, `arXiv:2510.10852v1` / *Phys. Rev. A* **113**, 042405 (2026).
+- `hlammiv/qudit_msd_search` (commit `2e8f6dcd`, 2026-12-03), which re-implements and extends that framework.
+
+Both sources are credited for the construction and comparison benchmarks; only the 11 puncture sets above are new. Claims are scoped strictly as follows:
+
+- **Ququints ($p = 5$):** `[[526, 99, 7]]_5` ($\gamma = 0.8583034\ldots$, rational enclosure $[0.858303433698, 0.858303433699]$) is the lowest yield exponent $\gamma$ we found among published $p = 5$ triorthogonal MSD codes with $n \le 625$. Relative to the prior best $p = 5$ finite-length code `[[519, 106, 5]]_5` ($\gamma \approx 0.98697$), this lowers $\gamma$ by $-0.12867$ while increasing distance by $+2$, and we found no prior $p = 5$ code with $\gamma < 0.98697$ through $n = 10^4$. We explicitly note that asymptotic families achieve lower $\gamma$ at much larger block lengths: Saha-Prakash's analytic Manhattan puncturing scheme reaches $\gamma \approx 0.9796$ around $n \sim 1.52 \times 10^{11}$ and $\gamma \approx 0.8351$ at $m = 28$ ($n \sim 3.72 \times 10^{19}$), while Golowich-Guruswami (`arXiv:2408.09254`) achieves $\gamma \to 0$ asymptotically.
+- **Qutrits ($p = 3$):** Improvements are scoped strictly to punctured $\mathrm{RM}_3(3, 5)$ codes at $d_Z \in \{3, 4, 5\}$ (increasing $k$ from $28 \to 31$ at $d = 5$, $37 \to 39$ at $d = 4$, and $43 \to 44$ at $d = 3$). They do **not** have the lowest $\gamma$ among all published qutrit triorthogonal codes of comparable length: Prakash and Saha's distance-2 family (*Quantum* **9**, 1768; `arXiv:2403.06228v3`) achieves lower $\gamma$ from $m = 8$ onward (`[[50, 22, 2]]_3`, $\gamma \approx 1.1844$), and Prakash's asymptotic algebraic-geometry family (`arXiv:2612.00419v1`) achieves lower exponents asymptotically.
+- **No optimality claim:** Neither $k$ at a given distance nor $\gamma$ is claimed to be optimal. Exact $X$ distances are not computed; only the rigorous lower bound $d_X \ge \max(d_Z, d(\mathrm{RM}_p(r, m)) - k)$ is reported.
+
+## Verification
+
+### Requirements
+
+- Linux / POSIX environment with `gcc` (C11, UBSan, pthreads), `sha256sum`, and `uv` (Python 3.12+).
+
+### One-Command Verification
+
+```bash
+./verify.sh
+```
+
+`./verify.sh` runs four gates in sequence (`set -euo pipefail`):
+
+1. `sha256sum -c CHECKSUMS` across all tracked repository files (excluding `CHECKSUMS` itself).
+2. `uv run python scripts/qudit_msd/certify.py check` — recomputes all exact $\mathbb{F}_p$ ranks, full space and punctured triorthogonality sums, stored minimum-weight logical witnesses, digests, and rational $\gamma$ enclosures for all 19 certificates (11 new codes, 7 published baselines, 1 negative control).
+3. `uv run python scripts/qudit_msd/note.py --check` — confirms `docs/qudit_msd_q5_q3_frontier_note.md` and `data/msd/qudit_q5_q3/summary.json` match deterministic generation from the JSON certificates verbatim.
+4. `uv run pytest -v -W error tests/test_qudit_msd_q5_q3.py` — executes all 31 tests, including compiling both UBSan C11 engines from source, live dual-engine replays of published Table 3 baselines and `[[518, 107, 5]]_5`, `LD_PRELOAD` `pthread_create` `EAGAIN` fail-closed fault injection (`fail_pthread.c`) on both engines, malformed-input rejection, and random brute-force differential testing over $\mathbb{F}_3, \mathbb{F}_5, \mathbb{F}_7$.
+
+### Live Replay Timing Notes for `[[526, 99, 7]]_5`
+
+- **Exact distance $d_Z = 7$ (`A_1..A_6 = 0` + explicit weight-7 witnesses):** Replays live in roughly **~40 seconds** on both engines (enumerating up to weight 6 proves $A_1 = \dots = A_6 = 0$, while any stored weight-7 word in `data/msd/qudit_q5_q3/certificates/q5-526-99-7.json` is verified directly in Python as a nontrivial logical operator).
+- **Full weight-7 enumeration ($A_7 = 5,700$, 1,425 projective words):** Exhaustively scanning the weight-7 meet-in-the-middle space across ~202.2B combinations takes approximately **64–80 minutes per engine** at 3 threads (`nice -n 15`):
+
+```bash
+# Fast replay of four representative small codes (seconds)
+uv run python scripts/qudit_msd/certify.py check --replay --only sp-112-13-3-q5 sp-206-37-4-q3 q5-111-14-3 q3-205-38-4
+
+# Full dual-engine replay of all 19 certificates (includes ~64-80 min/engine for q5-526-99-7)
+uv run python scripts/qudit_msd/certify.py check --replay
+```
+
+## Repository Layout
+
+- `src/qc_lab/msd/qudit_rm.py` — exact integer $\mathbb{F}_p$ Reed-Muller generator, triorthogonality verifier, puncturing, and Python meet-in-the-middle reference.
+- `src/qc_lab/msd_uuv.py` — exact rational logarithm and $\gamma$ interval enclosures (`fractions.Fraction`).
+- `scripts/qudit_msd/engine_hash.c`, `scripts/qudit_msd/engine_sort.c` — two independent C11 exact meet-in-the-middle dual-weight enumerators.
+- `scripts/qudit_msd/fail_pthread.c` — `LD_PRELOAD` `EAGAIN` shim verifying fail-closed thread error handling.
+- `scripts/qudit_msd/certify.py` — certificate builder, verifier, replay harness, and fault-injection runner.
+- `scripts/qudit_msd/note.py` — deterministic generator and checker for the summary JSON and technical note.
+- `scripts/qudit_msd/search_frontier.py` — heuristic puncture-set search tool (search output is never used as evidence).
+- `data/msd/qudit_q5_q3/` — 19 JSON certificates (`certificates/`), `inputs.json`, `prior_art.json`, `controls.json`, and `summary.json`.
+- `docs/qudit_msd_q5_q3_frontier_note.md` — full technical note generated from the certificates.
+- `tests/test_qudit_msd_q5_q3.py` — 31-test verification suite.
+- `CHECKSUMS` — SHA-256 manifest of all tracked files (sorted with `LC_ALL=C`).
+
+## License
+
+MIT License — see [`LICENSE`](LICENSE).
