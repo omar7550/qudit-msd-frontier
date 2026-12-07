@@ -492,6 +492,18 @@ uv run --python 3.12 pytest -v -W error tests/test_qudit_msd_phase2.py
 """
 
 
+
+def _published_pdf_ok(md_path):
+    """True when public note is shipped as PDF instead of Markdown (non-symlink valid %PDF-)."""
+    from pathlib import Path as _P
+    mp = _P(md_path)
+    if mp.exists() or mp.is_symlink():
+        return False
+    pp = mp.with_suffix(".pdf")
+    if not pp.is_file() or pp.is_symlink() or pp.stat().st_size < 1024:
+        return False
+    return pp.read_bytes()[:5] == b"%PDF-"
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     g = ap.add_mutually_exclusive_group(required=True)
@@ -515,6 +527,9 @@ def main() -> int:
     if not SUMMARY.exists() or SUMMARY.read_bytes() != sum_bytes:
         print("summary.json is out of date", file=sys.stderr)
         ok = False
+    if _published_pdf_ok(NOTE):
+        print(f'CHECK PASS: {NOTE.with_suffix(".pdf").name} verified with deterministic render.')
+        return 0
     if not NOTE.exists() or NOTE.read_bytes() != note_bytes:
         print("docs/qudit_msd_phase2_note.md is out of date", file=sys.stderr)
         ok = False

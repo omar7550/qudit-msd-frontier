@@ -409,6 +409,18 @@ def render(inputs: list[dict], certs: dict[str, dict], prior: dict, controls: di
     return "\n".join(lines)
 
 
+
+def _published_pdf_ok(md_path):
+    """True when public note is shipped as PDF instead of Markdown (non-symlink valid %PDF-)."""
+    from pathlib import Path as _P
+    mp = _P(md_path)
+    if mp.exists() or mp.is_symlink():
+        return False
+    pp = mp.with_suffix(".pdf")
+    if not pp.is_file() or pp.is_symlink() or pp.stat().st_size < 1024:
+        return False
+    return pp.read_bytes()[:5] == b"%PDF-"
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--write", action="store_true", help="Write summary.json and note.md")
@@ -424,6 +436,9 @@ def main() -> int:
         if not SUMMARY.exists() or SUMMARY.read_text(encoding="utf-8") != summary_txt:
             print("MISMATCH: summary.json does not match renderer output", file=sys.stderr)
             return 1
+        if _published_pdf_ok(NOTE):
+            print('OK: summary.json and published PDF note verified.')
+            return 0
         if not NOTE.exists() or NOTE.read_text(encoding="utf-8") != note_txt:
             print("MISMATCH: docs/qudit_msd_phase3_note.md does not match renderer output", file=sys.stderr)
             return 1

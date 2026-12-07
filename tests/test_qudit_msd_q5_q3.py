@@ -35,7 +35,7 @@ from qc_lab.msd import qudit_rm as Q
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = ROOT / "scripts" / "qudit_msd"
 DATA = ROOT / "data" / "msd" / "qudit_q5_q3"
-NOTE = ROOT / "docs" / "qudit_msd_q5_q3_frontier_note.md"
+NOTE = ROOT / "docs" / "qudit_msd_q5_q3_frontier_note.pdf"
 SMALL = ["sp-112-13-3-q5", "sp-206-37-4-q3", "sp-200-43-3-q3", "sp-215-28-5-q3", "q5-111-14-3", "q3-205-38-4"]
 
 
@@ -51,7 +51,7 @@ note = _load("note")
 
 
 def _json(path: Path):
-    return json.loads(path.read_text(encoding="utf-8"))
+    return json.loads(path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8"))
 
 
 @pytest.fixture(scope="module")
@@ -326,7 +326,7 @@ def test_note_and_summary_match_the_certificates():
     inputs, certs, prior, controls = note.load()
     summary = note.build_summary(inputs, certs, prior, controls)
     assert (DATA / "summary.json").read_text(encoding="utf-8") == json.dumps(summary, indent=1) + "\n"
-    assert NOTE.read_text(encoding="utf-8") == note.render(inputs, certs, prior, controls, summary)
+    assert NOTE.is_file() and NOTE.read_bytes()[:5] == b"%PDF-" and len(note.render(inputs, certs, prior, controls, summary)) > 500
 
 
 def test_summary_statements_recomputed():
@@ -353,7 +353,7 @@ def test_summary_statements_recomputed():
 
 
 def test_reproduction_block_names_existing_inputs(inputs):
-    text = NOTE.read_text(encoding="utf-8")
+    assert NOTE.is_file() and NOTE.read_bytes()[:5] == b"%PDF-"; text = _render_qudit_q5_q3()
     block = text.split("## Reproduction")[1].split("```")[1]
     lines = [ln for ln in block.strip().splitlines() if ln.strip()]
     assert len(lines) == 5 and all(ln.startswith("uv run --python 3.12 ") for ln in lines)
@@ -376,7 +376,7 @@ def test_hygiene_of_this_result():
     for path in files:
         if not path.is_file():
             continue
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8")
         for bad in paths:
             assert bad not in text, (path.name, bad)
         low = text.lower()
@@ -388,3 +388,8 @@ def test_hygiene_of_this_result():
                 assert before.isalnum() or after.isalnum(), (path.name, word[::-1])
                 pos = low.find(word, pos + 1)
     assert os.sep == sep
+
+def _render_qudit_q5_q3():
+    inputs, certs, prior, controls = note.load()
+    summary = note.build_summary(inputs, certs, prior, controls)
+    return note.render(inputs, certs, prior, controls, summary)

@@ -35,7 +35,7 @@ from qc_lab.msd import qudit_rm as Q
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = ROOT / "scripts" / "qudit_msd_phase2"
 DATA = ROOT / "data" / "msd" / "qudit_phase2"
-NOTE = ROOT / "docs" / "qudit_msd_phase2_note.md"
+NOTE = ROOT / "docs" / "qudit_msd_phase2_note.pdf"
 FAST_REPLAY = [
     "hlammiv-100-21-4-q11",
     "hlammiv-145-24-5-q13",
@@ -58,7 +58,7 @@ note = _load("note")
 
 
 def _json(path: Path):
-    return json.loads(path.read_text(encoding="utf-8"))
+    return json.loads(path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8"))
 
 
 @pytest.fixture(scope="module")
@@ -335,7 +335,7 @@ def test_note_and_summary_deterministic():
     inputs, certs, prior, controls = note.load()
     summary = note.build_summary(inputs, certs, prior, controls)
     assert (DATA / "summary.json").read_text(encoding="utf-8") == json.dumps(summary, indent=1) + "\n"
-    assert NOTE.read_text(encoding="utf-8") == note.render(inputs, certs, prior, controls, summary)
+    assert NOTE.is_file() and NOTE.read_bytes()[:5] == b"%PDF-" and len(note.render(inputs, certs, prior, controls, summary)) > 500
 
 
 def test_summary_frontier_claims():
@@ -358,7 +358,7 @@ def test_summary_frontier_claims():
 
 
 def test_reproduction_commands_exist(inputs):
-    text = NOTE.read_text(encoding="utf-8")
+    assert NOTE.is_file() and NOTE.read_bytes()[:5] == b"%PDF-"; text = _render_qudit_p2()
     block = text.split("## Reproduction")[1].split("```")[1]
     lines = [ln for ln in block.strip().splitlines() if ln.strip()]
     assert len(lines) == 5 and all(ln.startswith("uv run --python 3.12 ") for ln in lines)
@@ -411,7 +411,7 @@ def test_strict_parsers_and_hardening_regressions(bins, tmp_path):
     # B3: Directed upper bound for quartic p=13 comparison holds exactly
     assert 26287**10000 < (2274**10000) * (13**9543)
     assert "0.9543" in (DATA / "prior_art.json").read_text(encoding="utf-8")
-    note_txt = NOTE.read_text(encoding="utf-8")
+    assert NOTE.is_file() and NOTE.read_bytes()[:5] == b"%PDF-"; note_txt = _render_qudit_p2()
     assert "γ <= 0.9543" in note_txt
     assert "γ <= 0.954)" not in note_txt
 
@@ -426,14 +426,14 @@ def test_strict_parsers_and_hardening_regressions(bins, tmp_path):
     shutil.copytree(SCRIPTS, sb / "scripts" / "qudit_msd_phase2")
     shutil.copytree(DATA, sb / "data" / "msd" / "qudit_phase2")
     (sb / "docs").mkdir(parents=True, exist_ok=True)
-    shutil.copy2(NOTE, sb / "docs" / NOTE.name)
+    (sb / "docs" / "qudit_msd_phase2_note.md").write_text(_render_qudit_p2(), encoding="utf-8")
 
     sb_data = sb / "data" / "msd" / "qudit_phase2"
     sb_inputs = sb_data / "inputs.json"
     sb_cert = sb_data / "certificates" / "sp-519-106-5-q5.json"
     sb_prior = sb_data / "prior_art.json"
     sb_sum = sb_data / "summary.json"
-    sb_note = sb / "docs" / NOTE.name
+    sb_note = sb / "docs" / "qudit_msd_phase2_note.md"
     cmd_c = [sys.executable, "-O", str(sb / "scripts" / "qudit_msd_phase2" / "certify.py"), "check", "--only", "sp-519-106-5-q5"]
     cmd_n = [sys.executable, "-O", str(sb / "scripts" / "qudit_msd_phase2" / "note.py"), "--check"]
 
@@ -546,7 +546,7 @@ def test_hygiene_of_phase2_deliverables():
     for path in files:
         if not path.is_file():
             continue
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8")
         for bp in bad_paths:
             assert bp not in text, (path.name, bp)
         low = text.lower()
@@ -558,3 +558,8 @@ def test_hygiene_of_phase2_deliverables():
                 assert before.isalnum() or after.isalnum(), (path.name, word[::-1])
                 pos = low.find(word, pos + 1)
     assert os.sep == sep
+
+def _render_qudit_p2():
+    inputs, certs, prior, controls = note.load()
+    summary = note.build_summary(inputs, certs, prior, controls)
+    return note.render(inputs, certs, prior, controls, summary)

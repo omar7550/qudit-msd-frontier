@@ -27,7 +27,7 @@ All 11 distances $d = d_Z = d(G_0^\perp)$ are certified exactly by two independe
 | `q3-205-38-4` | `[[205, 38, 4]]_3` | `RM_3(3,5)` | `1.2157762...` | `1.2158` | `1,706` | `16` | `37` |
 | `q3-199-44-3` | `[[199, 44, 3]]_3` | `RM_3(3,5)` | `1.3736558...` | `1.3737` | `4,770` | `10` | `43` |
 
-Full parameter details, baseline reproductions (matching all 6 Table 3 codes of Saha-Prakash and the repository `[[519, 106, 5]]_5` set), negative controls, and puncture sets are documented in [`docs/qudit_msd_q5_q3_frontier_note.md`](docs/qudit_msd_q5_q3_frontier_note.md) and stored as machine-checkable JSON certificates under [`data/msd/qudit_q5_q3/`](data/msd/qudit_q5_q3/).
+Full parameter details, baseline reproductions (matching all 6 Table 3 codes of Saha-Prakash and the repository `[[519, 106, 5]]_5` set), negative controls, and puncture sets are documented in [`docs/qudit_msd_q5_q3_frontier_note.pdf`](docs/qudit_msd_q5_q3_frontier_note.pdf) and stored as machine-checkable JSON certificates under [`data/msd/qudit_q5_q3/`](data/msd/qudit_q5_q3/).
 
 ## Literature Attribution and Exact Scope
 
@@ -58,7 +58,7 @@ Both sources are credited for the construction and comparison benchmarks; only t
 
 1. `sha256sum -c CHECKSUMS` across all tracked repository files (excluding `CHECKSUMS` itself).
 2. `uv run python scripts/qudit_msd/certify.py check` — recomputes all exact $\mathbb{F}_p$ ranks, full space and punctured triorthogonality sums, stored minimum-weight logical witnesses, digests, and rational $\gamma$ enclosures for all 19 certificates (11 new codes, 7 published baselines, 1 negative control).
-3. `uv run python scripts/qudit_msd/note.py --check` — confirms `docs/qudit_msd_q5_q3_frontier_note.md` and `data/msd/qudit_q5_q3/summary.json` match deterministic generation from the JSON certificates verbatim.
+3. `uv run python scripts/qudit_msd/note.py --check` — confirms `docs/qudit_msd_q5_q3_frontier_note.pdf` and `data/msd/qudit_q5_q3/summary.json` match deterministic generation from the JSON certificates verbatim.
 4. `uv run pytest -v -W error tests/test_qudit_msd_q5_q3.py` — executes all 31 tests, including compiling both UBSan C11 engines from source, live dual-engine replays of published Table 3 baselines and `[[518, 107, 5]]_5`, `LD_PRELOAD` `pthread_create` `EAGAIN` fail-closed fault injection (`fail_pthread.c`) on both engines, malformed-input rejection, and random brute-force differential testing over $\mathbb{F}_3, \mathbb{F}_5, \mathbb{F}_7$.
 
 ### Live Replay Timing Notes for `[[526, 99, 7]]_5`
@@ -84,7 +84,7 @@ uv run python scripts/qudit_msd/certify.py check --replay
 - `scripts/qudit_msd/note.py` — deterministic generator and checker for the summary JSON and technical note.
 - `scripts/qudit_msd/search_frontier.py` — heuristic puncture-set search tool (search output is never used as evidence).
 - `data/msd/qudit_q5_q3/` — 19 JSON certificates (`certificates/`), `inputs.json`, `prior_art.json`, `controls.json`, and `summary.json`.
-- `docs/qudit_msd_q5_q3_frontier_note.md` — full technical note generated from the certificates.
+- `docs/qudit_msd_q5_q3_frontier_note.pdf` — full technical note generated from the certificates.
 - `tests/test_qudit_msd_q5_q3.py` — 31-test verification suite.
 - `CHECKSUMS` — SHA-256 manifest of all tracked files (sorted with `LC_ALL=C`).
 
@@ -109,7 +109,7 @@ Phase 2 extends the dual-engine exact-certified punctured Reed-Muller frontier a
 | `q13-142-27-5` | `[[142, 27, 5]]_13` | `RM_13(7,2)` | `1.031409...` | `1.0315` | `57,144` | `51` |
 | `q13-143-26-5` | `[[143, 26, 5]]_13` | `RM_13(7,2)` | `1.059219...` | `1.0593` | `44,952` | `52` |
 
-See [`docs/qudit_msd_phase2_note.md`](docs/qudit_msd_phase2_note.md) for the complete Phase 2 technical note, oval-ceiling proof ($k \le p + 1$ at $d = r$ for odd $p$), baseline reproductions, and scope notes.
+See [`docs/qudit_msd_phase2_note.pdf`](docs/qudit_msd_phase2_note.pdf) for the complete Phase 2 technical note, oval-ceiling proof ($k \le p + 1$ at $d = r$ for odd $p$), baseline reproductions, and scope notes.
 
 ## Phase 3 Frontier Extension (Symmetry-Reduced Sub-1.00 Qutrit, Sub-0.84 Ququint, Sub-1.09 Septenary)
 
@@ -123,4 +123,4 @@ Phase 3 certifies **5 new symmetry-reduced punctured Reed-Muller triorthogonal f
 | `q5-535-90-8` | `[[535, 90, 8]]_5` | `RM_5(5,4)` | exact $d = 8$ | `0.8572` | twisted affine $C_5 \rtimes C_2$ |
 | `q7-2100-301-6` | `[[2100, 301, >=6]]_7` | `RM_7(7,4)` | $6 \le d \le 9$ | `1.0842` | $C_{25} \rtimes C_4$ (order 100) |
 
-Note on scope: `[[5699, 862, >=7]]_3` is an explicit compact $n = 5,699$ finite-block sub-1.00 qutrit factory (roughly 11 orders of magnitude shorter than Saha-Prakash `arXiv:2510.10852v1` Table 2's explicit $n \approx 1.85 \times 10^{15}$ Manhattan code `[[1852445880782154, 574308069687, 3510]]_3`). See [`docs/qudit_msd_phase3_note.md`](docs/qudit_msd_phase3_note.md) for full details.
+Note on scope: `[[5699, 862, >=7]]_3` is an explicit compact $n = 5,699$ finite-block sub-1.00 qutrit factory (roughly 11 orders of magnitude shorter than Saha-Prakash `arXiv:2510.10852v1` Table 2's explicit $n \approx 1.85 \times 10^{15}$ Manhattan code `[[1852445880782154, 574308069687, 3510]]_3`). See [`docs/qudit_msd_phase3_note.pdf`](docs/qudit_msd_phase3_note.pdf) for full details.

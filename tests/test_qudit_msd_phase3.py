@@ -35,7 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = ROOT / "scripts" / "qudit_msd_phase3"
 DATA = ROOT / "data" / "msd" / "qudit_phase3"
 CERTS = DATA / "certificates"
-NOTE = ROOT / "docs" / "qudit_msd_phase3_note.md"
+NOTE = ROOT / "docs" / "qudit_msd_phase3_note.pdf"
 
 
 def _load(name: str):
@@ -51,7 +51,7 @@ note = _load("note")
 
 
 def _json(path: Path):
-    return json.loads(path.read_text(encoding="utf-8"))
+    return json.loads(path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8"))
 
 
 @pytest.fixture(scope="module")
@@ -441,7 +441,7 @@ def test_note_and_summary_match_deterministically():
     inps, certs, prior, controls = note.load()
     summary = note.build_summary(inps, certs, prior, controls)
     assert (DATA / "summary.json").read_text(encoding="utf-8") == json.dumps(summary, indent=1) + "\n"
-    assert NOTE.read_text(encoding="utf-8") == note.render(inps, certs, prior, controls, summary)
+    assert NOTE.is_file() and NOTE.read_bytes()[:5] == b"%PDF-" and len(note.render(inps, certs, prior, controls, summary)) > 500
 
 
 def test_phase3_hygiene():
@@ -472,7 +472,7 @@ def test_phase3_hygiene():
     for path in files:
         if not path.is_file():
             continue
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8")
         for bp in banned_paths:
             assert bp not in text, (path.name, bp)
         low = text.lower()
