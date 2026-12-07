@@ -1,0 +1,374 @@
+{
+ "format": "qudit-msd-phase3-certificate 1",
+ "id": "q5-532-93-8",
+ "kind": "record",
+ "p": 5,
+ "m": 4,
+ "r": 5,
+ "space_name": "RM_5(5,4)",
+ "n": 532,
+ "k": 93,
+ "d": 8,
+ "d_lower": 8,
+ "d_upper": 8,
+ "distance_exact": true,
+ "d_X_lower": 8,
+ "A_d": null,
+ "certified_L_d": null,
+ "enumerate_to": 7,
+ "gamma": {
+  "lower": "0.838707874797",
+  "upper": "0.838707874798",
+  "places": 12
+ },
+ "exact_inequalities": {
+  "gamma_lt_1": true,
+  "gamma_lt_0_84": true,
+  "gamma_lt_0_852160": true,
+  "gamma_lt_1_184424": true,
+  "gamma_lt_1_20": true
+ },
+ "columns_1idx": [
+  6,
+  8,
+  9,
+  30,
+  34,
+  49,
+  56,
+  57,
+  69,
+  72,
+  86,
+  88,
+  93,
+  97,
+  99,
+  101,
+  109,
+  110,
+  114,
+  116,
+  120,
+  124,
+  141,
+  144,
+  149,
+  150,
+  173,
+  175,
+  176,
+  181,
+  188,
+  189,
+  204,
+  205,
+  230,
+  231,
+  236,
+  240,
+  243,
+  246,
+  250,
+  251,
+  260,
+  263,
+  265,
+  266,
+  267,
+  305,
+  308,
+  311,
+  317,
+  318,
+  328,
+  332,
+  335,
+  347,
+  350,
+  355,
+  359,
+  363,
+  365,
+  389,
+  392,
+  394,
+  398,
+  399,
+  406,
+  408,
+  416,
+  418,
+  431,
+  432,
+  448,
+  449,
+  456,
+  457,
+  467,
+  475,
+  479,
+  487,
+  496,
+  498,
+  499,
+  507,
+  509,
+  511,
+  545,
+  547,
+  567,
+  589,
+  590,
+  600,
+  611
+ ],
+ "symmetry": {
+  "name": "C_3 x| C_2",
+  "affine_gens": [
+   {
+    "A": [
+     [
+      4,
+      1,
+      2,
+      1
+     ],
+     [
+      0,
+      4,
+      1,
+      2
+     ],
+     [
+      1,
+      1,
+      1,
+      2
+     ],
+     [
+      2,
+      4,
+      2,
+      4
+     ]
+    ],
+    "b": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "A": [
+     [
+      1,
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      0,
+      4,
+      4,
+      1
+     ],
+     [
+      0,
+      3,
+      0,
+      1
+     ]
+    ],
+    "b": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "witness": [
+  [
+   102,
+   1
+  ],
+  [
+   103,
+   2
+  ],
+  [
+   106,
+   2
+  ],
+  [
+   112,
+   2
+  ],
+  [
+   113,
+   1
+  ],
+  [
+   117,
+   2
+  ],
+  [
+   123,
+   2
+  ],
+  [
+   125,
+   2
+  ]
+ ],
+ "source": "Phase 3 C_3 x| C_2 Singer-Frobenius orbit punctured RM_5(5,4)",
+ "expected_A_d": null,
+ "published_L_d": null,
+ "python_checks": {
+  "space": {
+   "N": 625,
+   "dim": 122,
+   "rank": 122,
+   "max_triorthogonal_degree": 5,
+   "rows": 122,
+   "pairs_checked": 7503,
+   "pair_sums_nonzero": 0,
+   "triples_checked": 310124,
+   "triple_sums_nonzero": 0
+  },
+  "k": 93,
+  "n": 532,
+  "rho": 29,
+  "rank_on_punctures": 93,
+  "rank_G0": 29,
+  "punctured_triorthogonality": {
+   "rows": 122,
+   "logical_rows": 93,
+   "pairs_checked": 7503,
+   "pair_violations": 0,
+   "triples_checked": 310124,
+   "triple_violations": 0,
+   "x_logicals_inside_dual_of_g0": true
+  },
+  "dual": {
+   "degree": 10,
+   "min_distance": 15
+  },
+  "rm_min_distance": 100,
+  "symmetry_verified": {
+   "name": "C_3 x| C_2",
+   "num_generators": 2,
+   "group_order": 6,
+   "orbits_on_K": 93,
+   "covered_K": 532,
+   "largest_orbit_on_K": 6,
+   "smallest_orbit_on_K": 1,
+   "rowspace_G0_invariant": true,
+   "S_invariant": true,
+   "K_invariant": true
+  },
+  "witness_check": {
+   "weight": 8,
+   "canonical": true,
+   "in_dual_of_g0": true,
+   "logical_action_nonzero_entries": 7,
+   "is_nontrivial_logical": true
+  }
+ },
+ "engines": {
+  "cflags": [
+   "-std=c11",
+   "-O3",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-DNDEBUG",
+   "-fsanitize=undefined",
+   "-fno-sanitize-recover=all",
+   "-pthread"
+  ],
+  "threads": 2,
+  "engine_hash": {
+   "source_sha256": "66d12c7b29764843fbc6f8e0d902333badfc566f2df71a6ff05ec9feb8f2f3a2",
+   "seconds": 905.14,
+   "header": {
+    "p": 5,
+    "m": 4,
+    "r": 5,
+    "N": 625,
+    "dim": 122,
+    "k": 93,
+    "n": 532,
+    "rho": 29
+   },
+   "group": {
+    "gens": 2,
+    "orbits": 93,
+    "covered": 532
+   },
+   "orbit_cert": {
+    "max_w": 7,
+    "orbits": 93,
+    "found_canonical": 0,
+    "zero_below_or_eq": 1,
+    "min_w_found": 0
+   },
+   "triorth": {
+    "pairs": 7503,
+    "triples": 310124,
+    "bad_pairs": 0,
+    "bad_triples": 0
+   },
+   "A": {},
+   "words_count": 0,
+   "min_weight_found": null,
+   "words_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "engine_sort": {
+   "source_sha256": "1a8b8a0723d4381c5f8a1738641df96954d04b3f3eaa6fe4380ebd373c65f16b",
+   "seconds": 3091.28,
+   "header": {
+    "p": 5,
+    "m": 4,
+    "r": 5,
+    "N": 625,
+    "dim": 122,
+    "k": 93,
+    "n": 532,
+    "rho": 29
+   },
+   "group": {
+    "gens": 2,
+    "orbits": 93,
+    "covered": 532
+   },
+   "orbit_cert": {
+    "max_w": 7,
+    "orbits": 93,
+    "found_canonical": 0,
+    "zero_below_or_eq": 1,
+    "min_w_found": 0
+   },
+   "triorth": {
+    "pairs": 7503,
+    "triples": 310124,
+    "bad_pairs": 0,
+    "bad_triples": 0
+   },
+   "A": {},
+   "words_count": 0,
+   "min_weight_found": null,
+   "words_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "engines_agree": true
+ }
+}

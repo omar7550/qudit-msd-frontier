@@ -1,0 +1,160 @@
+{
+ "format": "qudit-msd-phase3-prior-art 1",
+ "read_on": "2026-12-06",
+ "papers": {
+  "saha_prakash_2025": {
+   "arxiv": "2510.10852v1",
+   "journal": "Phys. Rev. A 113, 042405 (2026)",
+   "title": "Sublogarithmic Distillation in all Prime Dimensions using Punctured Reed-Muller Codes",
+   "authors": "Tanay Saha and Shiroman Prakash",
+   "published": "2025-10-12",
+   "definition_1": "Classical triorthogonal space over F_p: all pair products and all triple products of rows sum to zero modulo p (unit weights c_i = 1).",
+   "distance_convention": "Section 2 and Theorem 3: d = d(G_0^perp), the smallest number of F_p-linearly dependent columns of the shortened matrix G_0.",
+   "table_2_sub1_qutrit": {
+    "n": 1852445880782154,
+    "k": 574308069687,
+    "d": 3510,
+    "dk": 2015821324601370,
+    "note": "Explicit finite-block Manhattan punctured RM qutrit code in Table 2 with d*k = 2015821324601370 > n = 1852445880782154, achieving finite-block gamma < 1 at n ~ 1.85e15."
+   },
+   "table_3_best": {
+    "p3": {
+     "space": "RM_3(3,5)",
+     "n": 206,
+     "k": 37,
+     "d": 4,
+     "A_d": 880,
+     "gamma_printed": "1.24"
+    },
+    "p5_small": {
+     "space": "RM_5(3,3)",
+     "n": 112,
+     "k": 13,
+     "d": 3,
+     "A_d": 512,
+     "appendix_eq": "Appendix C Eq. 78"
+    },
+    "p5": {
+     "space": "RM_5(5,4)",
+     "n": 519,
+     "k": 106,
+     "d": 5,
+     "A_d": 2180,
+     "gamma_printed": "0.99"
+    }
+   }
+  },
+  "prakash_saha_2024": {
+   "arxiv": "2403.06228v3",
+   "journal": "Quantum 9, 1768 (2025)",
+   "title": "Low Overhead Qutrit Magic State Distillation",
+   "authors": "Shiroman Prakash and Tanay Saha",
+   "published": "2025-06-04",
+   "family": "[[9m - k, k, 2]]_3 for positive integers m and k <= 3m - 2; at m = 8, [[50, 22, 2]]_3 achieves gamma = log_2(50/22) = 1.184424571... (~1.184425 rounded to six decimals) and approaches 1 from above as m -> infinity at fixed distance d = 2."
+  },
+  "golowich_guruswami_2024": {
+   "arxiv": "2408.09254",
+   "title": "Asymptotically Good Quantum Codes with Transversal Non-Clifford Gates",
+   "authors": "Louis Golowich and Venkatesan Guruswami",
+   "published": "2024-08-17",
+   "relevance": "Asymptotically good quantum codes with transversal non-Clifford gates (constant rate and linear distance as n -> infinity, complementary to explicit finite-block punctured Reed-Muller factories)."
+  },
+  "prakash_2026": {
+   "arxiv": "2612.00419v1",
+   "title": "Asymptotically good qutrit codes with a transversal single-qutrit non-Clifford gate",
+   "authors": "Shiroman Prakash",
+   "published": "2026-11-30",
+   "relevance": "Asymptotically good qutrit CSS codes via algebraic geometry codes over F_81 mapped by an F_3-linear map phi: F_81 -> F_3^9, achieving rate R and relative Z-distance delta_Z >= 1/54 - 5R/12 (constant overhead gamma -> 0 asymptotically as n -> infinity; asymptotic construction rather than an explicit small finite-block punctured RM factory)."
+  }
+ },
+ "repositories": {
+  "hlammiv_qudit_msd_search": {
+   "name": "hlammiv/qudit_msd_search",
+   "url": "https://github.com/hlammiv/qudit_msd_search",
+   "commit": "2e8f6dcd2c4608110c5c04ae6c83d03f5d06b1fd",
+   "commit_date": "2026-12-03T18:31:03Z",
+   "files": {
+    "RESULTS.md": "26729d155a1916539d7af3ee4b0472e1aa5a5b5a",
+    "QUTRIT_PARETO.md": "9cec9df0dea97e0114889a4e26c17af25919dc72",
+    "PERFORMANCE.md": "bcce7a95b75d765f38a4287efffa123dfacfc2e0",
+    "COVERAGE.md": "8276ae7037c3e80a5159f714c1ceef14028d6a77",
+    "CERTIFY_P7.md": "e693b42212a34a029abf13734bf590253044aaff",
+    "runs/weighted/p7_m3_scores_2026-10-26.json": "485ea52871f0109a8d02ac150e39f223f6e76f14"
+   },
+   "best_unit_charge": {
+    "p3": {
+     "space": "RM_3(3,5)",
+     "n": 206,
+     "k": 37,
+     "d": 4,
+     "gamma_printed": "1.239",
+     "statement": "QUTRIT_PARETO.md states a sublogarithmic (gamma < 1) qutrit code is out of reach at small sizes, citing analytic Manhattan crossover n >= 10^8."
+    },
+    "p5": {
+     "space": "RM_5(5,4)",
+     "n": 519,
+     "k": 106,
+     "d": 5,
+     "gamma_printed": "0.987"
+    },
+    "p7_m3": {
+     "space": "RM_7(5,3)",
+     "n": 319,
+     "k": 24,
+     "d": 5,
+     "published_L_d": 138,
+     "gamma_printed": "1.6075",
+     "note": "Upstream JSON publishes puncture points, (n, k, d) = (319, 24, 5), and per-output average L_d = 138; A_5 = 1656 is our Phase 3 full-weight census (276 canonical words with 2 nonzero logical entries each, giving L_5 = (276*6*2)/24 = 138)."
+    },
+    "p7_m4": {
+     "space": "RM_7(7,4)",
+     "n": 2093,
+     "k": 308,
+     "d": 5,
+     "gamma_printed": "1.1906",
+     "note": "Unit-charge m=4 baseline in RESULTS.md section 1. Multi-species weighted sphere-charge supports on F_7^4 (requiring U, U^2, U^3 raw species) reach [[1745,271,7]]_7 at gamma=0.957 (or U-count exponent 1.35 when only raw U is available)."
+    }
+   }
+  },
+  "aanhaislam_qudit_msd_search": {
+   "name": "aanhaislam/qudit_msd_search",
+   "url": "https://github.com/aanhaislam/qudit_msd_search",
+   "commit": "ce8f65ce8846a29b71fac97a23338a9b4a8c6a34",
+   "commit_date": "2026-06-30T11:57:56Z"
+  }
+ },
+ "phase1_main": {
+  "commit": "0e6287e5",
+  "note": "docs/qudit_msd_q5_q3_frontier_note.md",
+  "p3_best": {
+   "id": "q3-204-39-4",
+   "space": "RM_3(3,5)",
+   "n": 204,
+   "k": 39,
+   "d": 4,
+   "A_d": 2964,
+   "gamma_lower": "1.193511124570",
+   "gamma_upper": "1.193511124571"
+  },
+  "p3_d5_best": {
+   "id": "q3-212-31-5",
+   "space": "RM_3(3,5)",
+   "n": 212,
+   "k": 31,
+   "d": 5,
+   "A_d": 2184,
+   "gamma_lower": "1.194577940775",
+   "gamma_upper": "1.194577940776"
+  },
+  "p5_best": {
+   "id": "q5-526-99-7",
+   "space": "RM_5(5,4)",
+   "n": 526,
+   "k": 99,
+   "d": 7,
+   "A_d": 5700,
+   "gamma_lower": "0.858303433698",
+   "gamma_upper": "0.858303433699"
+  }
+ }
+}

@@ -110,3 +110,17 @@ Phase 2 extends the dual-engine exact-certified punctured Reed-Muller frontier a
 | `q13-143-26-5` | `[[143, 26, 5]]_13` | `RM_13(7,2)` | `1.059219...` | `1.0593` | `44,952` | `52` |
 
 See [`docs/qudit_msd_phase2_note.md`](docs/qudit_msd_phase2_note.md) for the complete Phase 2 technical note, oval-ceiling proof ($k \le p + 1$ at $d = r$ for odd $p$), baseline reproductions, and scope notes.
+
+## Phase 3 Frontier Extension (Symmetry-Reduced Sub-1.00 Qutrit, Sub-0.84 Ququint, Sub-1.09 Septenary)
+
+Phase 3 certifies **5 new symmetry-reduced punctured Reed-Muller triorthogonal factories** across $p \in \{3, 5, 7\}$ (plus 4 verbatim published baselines):
+
+| Certificate | Code | Space | Distance Cert | $\gamma \le$ | Symmetry |
+|---|---|---|---|---:|---|
+| `q3-5699-862-7` | `[[5699, 862, >=7]]_3` | `RM_3(5,8)` | $7 \le d \le 10$ | `0.9707` ($< 1.00$) | $C_{41} \rtimes C_8$ (order 328) |
+| `q3-1953-234-6` | `[[1953, 234, 6]]_3` | `RM_3(4,7)` | exact $d = 6$ | `1.1842` | affine symmetry |
+| `q5-532-93-8` | `[[532, 93, 8]]_5` | `RM_5(5,4)` | exact $d = 8$ | `0.8388` ($< 0.84$) | twisted affine $C_5 \rtimes C_2$ |
+| `q5-535-90-8` | `[[535, 90, 8]]_5` | `RM_5(5,4)` | exact $d = 8$ | `0.8572` | twisted affine $C_5 \rtimes C_2$ |
+| `q7-2100-301-6` | `[[2100, 301, >=6]]_7` | `RM_7(7,4)` | $6 \le d \le 9$ | `1.0842` | $C_{25} \rtimes C_4$ (order 100) |
+
+Note on scope: `[[5699, 862, >=7]]_3` is an explicit compact $n = 5,699$ finite-block sub-1.00 qutrit factory (roughly 11 orders of magnitude shorter than Saha-Prakash `arXiv:2510.10852v1` Table 2's explicit $n \approx 1.85 \times 10^{15}$ Manhattan code `[[1852445880782154, 574308069687, 3510]]_3`). See [`docs/qudit_msd_phase3_note.md`](docs/qudit_msd_phase3_note.md) for full details.

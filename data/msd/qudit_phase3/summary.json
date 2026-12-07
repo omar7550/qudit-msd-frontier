@@ -1,0 +1,388 @@
+{
+ "format": "qudit-msd-phase3-summary 1",
+ "prior_art_date": "2026-12-06",
+ "total_certificates": 9,
+ "records_count": 5,
+ "baselines_count": 4,
+ "controls_count": 0,
+ "best_by_prime": {
+  "3": {
+   "id": "q3-5699-862-7",
+   "code": "[[5699, 862, >=7]]_3",
+   "space": "RM_3(5,8)",
+   "gamma_lower": "0.970646424804",
+   "gamma_upper": "0.970646424805",
+   "distance_exact": false,
+   "d_lower": 7,
+   "d_upper": 10
+  },
+  "5": {
+   "id": "q5-532-93-8",
+   "code": "[[532, 93, 8]]_5",
+   "space": "RM_5(5,4)",
+   "gamma_lower": "0.838707874797",
+   "gamma_upper": "0.838707874798",
+   "distance_exact": true,
+   "d_lower": 8,
+   "d_upper": 8
+  },
+  "7": {
+   "id": "q7-2100-301-6",
+   "code": "[[2100, 301, >=6]]_7",
+   "space": "RM_7(7,4)",
+   "gamma_lower": "1.084175857488",
+   "gamma_upper": "1.084175857489",
+   "distance_exact": false,
+   "d_lower": 6,
+   "d_upper": 9
+  }
+ },
+ "baseline_checks": [
+  {
+   "id": "sp-206-37-4-q3",
+   "code": "[[206, 37, 4]]_3",
+   "expected_A_d": 880,
+   "certified_A_d": 880,
+   "published_L_d": null,
+   "certified_L_d": "10422/37",
+   "exact_match": true
+  },
+  {
+   "id": "sp-112-13-3-q5",
+   "code": "[[112, 13, 3]]_5",
+   "expected_A_d": 512,
+   "certified_A_d": 512,
+   "published_L_d": null,
+   "certified_L_d": "2852/13",
+   "exact_match": true
+  },
+  {
+   "id": "sp-519-106-5-q5",
+   "code": "[[519, 106, 5]]_5",
+   "expected_A_d": 2180,
+   "certified_A_d": 2180,
+   "published_L_d": null,
+   "certified_L_d": "88346/53",
+   "exact_match": true
+  },
+  {
+   "id": "hlammiv-319-24-5-q7",
+   "code": "[[319, 24, 5]]_7",
+   "expected_A_d": null,
+   "certified_A_d": 1656,
+   "published_L_d": 138,
+   "certified_L_d": 138,
+   "exact_match": true
+  }
+ ],
+ "thread_fault_fail_closed": true,
+ "tamper_controls_rejected": true,
+ "rows": [
+  {
+   "id": "sp-206-37-4-q3",
+   "kind": "baseline",
+   "code": "[[206, 37, 4]]_3",
+   "space": "RM_3(3,5)",
+   "p": 3,
+   "m": 5,
+   "r": 3,
+   "n": 206,
+   "k": 37,
+   "d_lower": 4,
+   "d_upper": 4,
+   "distance_exact": true,
+   "d_X_lower": 17,
+   "A_d": 880,
+   "enumerate_to": 4,
+   "gamma_lower": "1.238523580777",
+   "gamma_upper": "1.238523580778",
+   "exact_inequalities": {
+    "gamma_lt_1": false,
+    "gamma_lt_0_84": false,
+    "gamma_lt_0_852160": false,
+    "gamma_lt_1_184424": false,
+    "gamma_lt_1_20": false
+   },
+   "symmetry_group": null,
+   "symmetry_order": null,
+   "orbits_on_K": null,
+   "engines_agree": true,
+   "engine_seconds": {
+    "engine_hash": 0.01,
+    "engine_sort": 0.01
+   }
+  },
+  {
+   "id": "sp-112-13-3-q5",
+   "kind": "baseline",
+   "code": "[[112, 13, 3]]_5",
+   "space": "RM_5(3,3)",
+   "p": 5,
+   "m": 3,
+   "r": 3,
+   "n": 112,
+   "k": 13,
+   "d_lower": 3,
+   "d_upper": 3,
+   "distance_exact": true,
+   "d_X_lower": 37,
+   "A_d": 512,
+   "enumerate_to": 3,
+   "gamma_lower": "1.960245243974",
+   "gamma_upper": "1.960245243975",
+   "exact_inequalities": {
+    "gamma_lt_1": false,
+    "gamma_lt_0_84": false,
+    "gamma_lt_0_852160": false,
+    "gamma_lt_1_184424": false,
+    "gamma_lt_1_20": false
+   },
+   "symmetry_group": null,
+   "symmetry_order": null,
+   "orbits_on_K": null,
+   "engines_agree": true,
+   "engine_seconds": {
+    "engine_hash": 0.0,
+    "engine_sort": 0.01
+   }
+  },
+  {
+   "id": "sp-519-106-5-q5",
+   "kind": "baseline",
+   "code": "[[519, 106, 5]]_5",
+   "space": "RM_5(5,4)",
+   "p": 5,
+   "m": 4,
+   "r": 5,
+   "n": 519,
+   "k": 106,
+   "d_lower": 5,
+   "d_upper": 5,
+   "distance_exact": true,
+   "d_X_lower": 5,
+   "A_d": 2180,
+   "enumerate_to": 5,
+   "gamma_lower": "0.986968665757",
+   "gamma_upper": "0.986968665758",
+   "exact_inequalities": {
+    "gamma_lt_1": true,
+    "gamma_lt_0_84": false,
+    "gamma_lt_0_852160": false,
+    "gamma_lt_1_184424": true,
+    "gamma_lt_1_20": true
+   },
+   "symmetry_group": null,
+   "symmetry_order": null,
+   "orbits_on_K": null,
+   "engines_agree": true,
+   "engine_seconds": {
+    "engine_hash": 34.18,
+    "engine_sort": 53.37
+   }
+  },
+  {
+   "id": "hlammiv-319-24-5-q7",
+   "kind": "baseline",
+   "code": "[[319, 24, 5]]_7",
+   "space": "RM_7(5,3)",
+   "p": 7,
+   "m": 3,
+   "r": 5,
+   "n": 319,
+   "k": 24,
+   "d_lower": 5,
+   "d_upper": 5,
+   "distance_exact": true,
+   "d_X_lower": 74,
+   "A_d": 1656,
+   "enumerate_to": 5,
+   "gamma_lower": "1.607478767866",
+   "gamma_upper": "1.607478767867",
+   "exact_inequalities": {
+    "gamma_lt_1": false,
+    "gamma_lt_0_84": false,
+    "gamma_lt_0_852160": false,
+    "gamma_lt_1_184424": false,
+    "gamma_lt_1_20": false
+   },
+   "symmetry_group": null,
+   "symmetry_order": null,
+   "orbits_on_K": null,
+   "engines_agree": true,
+   "engine_seconds": {
+    "engine_hash": 18.54,
+    "engine_sort": 38.29
+   }
+  },
+  {
+   "id": "q3-1953-234-6",
+   "kind": "record",
+   "code": "[[1953, 234, 6]]_3",
+   "space": "RM_3(4,7)",
+   "p": 3,
+   "m": 7,
+   "r": 4,
+   "n": 1953,
+   "k": 234,
+   "d_lower": 6,
+   "d_upper": 6,
+   "distance_exact": true,
+   "d_X_lower": 9,
+   "A_d": null,
+   "enumerate_to": 6,
+   "gamma_lower": "1.184199582566",
+   "gamma_upper": "1.184199582567",
+   "exact_inequalities": {
+    "gamma_lt_1": false,
+    "gamma_lt_0_84": false,
+    "gamma_lt_0_852160": false,
+    "gamma_lt_1_184424": true,
+    "gamma_lt_1_20": true
+   },
+   "symmetry_group": "C_7 x| C_3",
+   "symmetry_order": 21,
+   "orbits_on_K": 107,
+   "engines_agree": true,
+   "engine_seconds": {
+    "engine_hash": 108.45,
+    "engine_sort": 314.32
+   }
+  },
+  {
+   "id": "q3-5699-862-7",
+   "kind": "record",
+   "code": "[[5699, 862, >=7]]_3",
+   "space": "RM_3(5,8)",
+   "p": 3,
+   "m": 8,
+   "r": 5,
+   "n": 5699,
+   "k": 862,
+   "d_lower": 7,
+   "d_upper": 10,
+   "distance_exact": false,
+   "d_X_lower": 7,
+   "A_d": null,
+   "enumerate_to": 6,
+   "gamma_lower": "0.970646424804",
+   "gamma_upper": "0.970646424805",
+   "exact_inequalities": {
+    "gamma_lt_1": true,
+    "gamma_lt_0_84": false,
+    "gamma_lt_0_852160": false,
+    "gamma_lt_1_184424": true,
+    "gamma_lt_1_20": true
+   },
+   "symmetry_group": "C_41 x| C_8",
+   "symmetry_order": 328,
+   "orbits_on_K": 28,
+   "engines_agree": true,
+   "engine_seconds": {
+    "engine_hash": 1922.37,
+    "engine_sort": 9162.0
+   }
+  },
+  {
+   "id": "q5-535-90-8",
+   "kind": "record",
+   "code": "[[535, 90, 8]]_5",
+   "space": "RM_5(5,4)",
+   "p": 5,
+   "m": 4,
+   "r": 5,
+   "n": 535,
+   "k": 90,
+   "d_lower": 8,
+   "d_upper": 8,
+   "distance_exact": true,
+   "d_X_lower": 10,
+   "A_d": null,
+   "enumerate_to": 7,
+   "gamma_lower": "0.857180661652",
+   "gamma_upper": "0.857180661653",
+   "exact_inequalities": {
+    "gamma_lt_1": true,
+    "gamma_lt_0_84": false,
+    "gamma_lt_0_852160": false,
+    "gamma_lt_1_184424": true,
+    "gamma_lt_1_20": true
+   },
+   "symmetry_group": "twisted affine C_5 x| C_2",
+   "symmetry_order": 10,
+   "orbits_on_K": 65,
+   "engines_agree": true,
+   "engine_seconds": {
+    "engine_hash": 320.58,
+    "engine_sort": 2320.62
+   }
+  },
+  {
+   "id": "q5-532-93-8",
+   "kind": "record",
+   "code": "[[532, 93, 8]]_5",
+   "space": "RM_5(5,4)",
+   "p": 5,
+   "m": 4,
+   "r": 5,
+   "n": 532,
+   "k": 93,
+   "d_lower": 8,
+   "d_upper": 8,
+   "distance_exact": true,
+   "d_X_lower": 8,
+   "A_d": null,
+   "enumerate_to": 7,
+   "gamma_lower": "0.838707874797",
+   "gamma_upper": "0.838707874798",
+   "exact_inequalities": {
+    "gamma_lt_1": true,
+    "gamma_lt_0_84": true,
+    "gamma_lt_0_852160": true,
+    "gamma_lt_1_184424": true,
+    "gamma_lt_1_20": true
+   },
+   "symmetry_group": "C_3 x| C_2",
+   "symmetry_order": 6,
+   "orbits_on_K": 93,
+   "engines_agree": true,
+   "engine_seconds": {
+    "engine_hash": 905.14,
+    "engine_sort": 3091.28
+   }
+  },
+  {
+   "id": "q7-2100-301-6",
+   "kind": "record",
+   "code": "[[2100, 301, >=6]]_7",
+   "space": "RM_7(7,4)",
+   "p": 7,
+   "m": 4,
+   "r": 7,
+   "n": 2100,
+   "k": 301,
+   "d_lower": 6,
+   "d_upper": 9,
+   "distance_exact": false,
+   "d_X_lower": 6,
+   "A_d": null,
+   "enumerate_to": 5,
+   "gamma_lower": "1.084175857488",
+   "gamma_upper": "1.084175857489",
+   "exact_inequalities": {
+    "gamma_lt_1": false,
+    "gamma_lt_0_84": false,
+    "gamma_lt_0_852160": false,
+    "gamma_lt_1_184424": true,
+    "gamma_lt_1_20": true
+   },
+   "symmetry_group": "C_25 x| C_4",
+   "symmetry_order": 100,
+   "orbits_on_K": 33,
+   "engines_agree": true,
+   "engine_seconds": {
+    "engine_hash": 63.05,
+    "engine_sort": 128.29
+   }
+  }
+ ]
+}

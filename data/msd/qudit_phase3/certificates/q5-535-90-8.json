@@ -1,0 +1,371 @@
+{
+ "format": "qudit-msd-phase3-certificate 1",
+ "id": "q5-535-90-8",
+ "kind": "record",
+ "p": 5,
+ "m": 4,
+ "r": 5,
+ "space_name": "RM_5(5,4)",
+ "n": 535,
+ "k": 90,
+ "d": 8,
+ "d_lower": 8,
+ "d_upper": 8,
+ "distance_exact": true,
+ "d_X_lower": 10,
+ "A_d": null,
+ "certified_L_d": null,
+ "enumerate_to": 7,
+ "gamma": {
+  "lower": "0.857180661652",
+  "upper": "0.857180661653",
+  "places": 12
+ },
+ "exact_inequalities": {
+  "gamma_lt_1": true,
+  "gamma_lt_0_84": false,
+  "gamma_lt_0_852160": false,
+  "gamma_lt_1_184424": true,
+  "gamma_lt_1_20": true
+ },
+ "columns_1idx": [
+  10,
+  12,
+  17,
+  25,
+  28,
+  32,
+  47,
+  54,
+  58,
+  61,
+  65,
+  66,
+  70,
+  73,
+  83,
+  98,
+  114,
+  119,
+  127,
+  128,
+  133,
+  134,
+  137,
+  144,
+  149,
+  152,
+  170,
+  187,
+  193,
+  203,
+  215,
+  218,
+  224,
+  233,
+  240,
+  245,
+  255,
+  266,
+  295,
+  297,
+  305,
+  307,
+  312,
+  321,
+  329,
+  335,
+  346,
+  354,
+  355,
+  359,
+  362,
+  368,
+  372,
+  373,
+  380,
+  386,
+  407,
+  415,
+  430,
+  431,
+  442,
+  447,
+  454,
+  456,
+  475,
+  479,
+  480,
+  482,
+  483,
+  488,
+  492,
+  499,
+  502,
+  503,
+  509,
+  514,
+  517,
+  523,
+  524,
+  527,
+  540,
+  563,
+  567,
+  578,
+  584,
+  588,
+  595,
+  615,
+  620,
+  623
+ ],
+ "symmetry": {
+  "name": "twisted affine C_5 x| C_2",
+  "affine_gens": [
+   {
+    "A": [
+     [
+      1,
+      1,
+      3,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      3
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    "b": [
+     4,
+     1,
+     3,
+     1
+    ]
+   },
+   {
+    "A": [
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      4
+     ]
+    ],
+    "b": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "witness": [
+  [
+   2,
+   1
+  ],
+  [
+   52,
+   1
+  ],
+  [
+   77,
+   4
+  ],
+  [
+   102,
+   4
+  ],
+  [
+   162,
+   1
+  ],
+  [
+   347,
+   3
+  ],
+  [
+   457,
+   3
+  ],
+  [
+   542,
+   1
+  ]
+ ],
+ "source": "Phase 3 fixed-point-free twisted affine C_5 x| C_2 orbit punctured RM_5(5,4)",
+ "expected_A_d": null,
+ "published_L_d": null,
+ "python_checks": {
+  "space": {
+   "N": 625,
+   "dim": 122,
+   "rank": 122,
+   "max_triorthogonal_degree": 5,
+   "rows": 122,
+   "pairs_checked": 7503,
+   "pair_sums_nonzero": 0,
+   "triples_checked": 310124,
+   "triple_sums_nonzero": 0
+  },
+  "k": 90,
+  "n": 535,
+  "rho": 32,
+  "rank_on_punctures": 90,
+  "rank_G0": 32,
+  "punctured_triorthogonality": {
+   "rows": 122,
+   "logical_rows": 90,
+   "pairs_checked": 7503,
+   "pair_violations": 0,
+   "triples_checked": 310124,
+   "triple_violations": 0,
+   "x_logicals_inside_dual_of_g0": true
+  },
+  "dual": {
+   "degree": 10,
+   "min_distance": 15
+  },
+  "rm_min_distance": 100,
+  "symmetry_verified": {
+   "name": "twisted affine C_5 x| C_2",
+   "num_generators": 2,
+   "group_order": 10,
+   "orbits_on_K": 65,
+   "covered_K": 535,
+   "largest_orbit_on_K": 10,
+   "smallest_orbit_on_K": 5,
+   "rowspace_G0_invariant": true,
+   "S_invariant": true,
+   "K_invariant": true
+  },
+  "witness_check": {
+   "weight": 8,
+   "canonical": true,
+   "in_dual_of_g0": true,
+   "logical_action_nonzero_entries": 8,
+   "is_nontrivial_logical": true
+  }
+ },
+ "engines": {
+  "cflags": [
+   "-std=c11",
+   "-O3",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-DNDEBUG",
+   "-fsanitize=undefined",
+   "-fno-sanitize-recover=all",
+   "-pthread"
+  ],
+  "threads": 2,
+  "engine_hash": {
+   "source_sha256": "66d12c7b29764843fbc6f8e0d902333badfc566f2df71a6ff05ec9feb8f2f3a2",
+   "seconds": 320.58,
+   "header": {
+    "p": 5,
+    "m": 4,
+    "r": 5,
+    "N": 625,
+    "dim": 122,
+    "k": 90,
+    "n": 535,
+    "rho": 32
+   },
+   "group": {
+    "gens": 2,
+    "orbits": 65,
+    "covered": 535
+   },
+   "orbit_cert": {
+    "max_w": 7,
+    "orbits": 65,
+    "found_canonical": 0,
+    "zero_below_or_eq": 1,
+    "min_w_found": 0
+   },
+   "triorth": {
+    "pairs": 7503,
+    "triples": 310124,
+    "bad_pairs": 0,
+    "bad_triples": 0
+   },
+   "A": {},
+   "words_count": 0,
+   "min_weight_found": null,
+   "words_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "engine_sort": {
+   "source_sha256": "1a8b8a0723d4381c5f8a1738641df96954d04b3f3eaa6fe4380ebd373c65f16b",
+   "seconds": 2320.62,
+   "header": {
+    "p": 5,
+    "m": 4,
+    "r": 5,
+    "N": 625,
+    "dim": 122,
+    "k": 90,
+    "n": 535,
+    "rho": 32
+   },
+   "group": {
+    "gens": 2,
+    "orbits": 65,
+    "covered": 535
+   },
+   "orbit_cert": {
+    "max_w": 7,
+    "orbits": 65,
+    "found_canonical": 0,
+    "zero_below_or_eq": 1,
+    "min_w_found": 0
+   },
+   "triorth": {
+    "pairs": 7503,
+    "triples": 310124,
+    "bad_pairs": 0,
+    "bad_triples": 0
+   },
+   "A": {},
+   "words_count": 0,
+   "min_weight_found": null,
+   "words_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "engines_agree": true
+ }
+}

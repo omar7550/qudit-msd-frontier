@@ -1,0 +1,63 @@
+{
+ "format": "qudit-msd-phase3-controls 1",
+ "thread_creation_fault": {
+  "mechanism": "LD_PRELOAD shim (scripts/qudit_msd_phase3/fail_pthread.c) returning EAGAIN from pthread_create",
+  "fail_closed": true,
+  "engines": {
+   "engine_hash": {
+    "normal_exit": 0,
+    "eagain_exit": 3,
+    "result_printed_on_eagain": false
+   },
+   "engine_sort": {
+    "normal_exit": 0,
+    "eagain_exit": 3,
+    "result_printed_on_eagain": false
+   }
+  }
+ },
+ "symmetry_tamper_controls": [
+  {
+   "id": "rm324-perm-breaks-rowspace-g0",
+   "description": "Permutation on RM_3(2,4) preserving S -> S and K -> K while violating rowspace(G_0 * P_g) == rowspace(G_0)",
+   "engine_hash_exit": 4,
+   "engine_sort_exit": 4,
+   "result_printed": false,
+   "both_rejected": true
+  },
+  {
+   "id": "rm324-aff-breaks-S-invariance",
+   "description": "Coordinate swap x_0 <-> x_2 on RM_3(2,4) failing to preserve puncture set S",
+   "engine_hash_exit": 4,
+   "engine_sort_exit": 4,
+   "result_printed": false,
+   "both_rejected": true
+  }
+ ],
+ "non_coplanar_heuristic_controls": [
+  {
+   "id": "rm54-c13xc2-k91-plane-false-positive",
+   "space": "RM_5(5,4)",
+   "k": 91,
+   "d_plane_heuristic": 8,
+   "certified_true_d": 7,
+   "canonical_weight_7_words": 24,
+   "sample_witness": [[1, 1], [9, 3], [19, 4], [86, 3], [248, 3], [414, 3], [599, 2]],
+   "lesson": "Affine 2-plane minimum-support screening alone can miss non-coplanar weight-7 logical words; exact dual-engine certification is required."
+  },
+  {
+   "id": "rm54-s4-k92-fixed-subspace-collapse",
+   "space": "RM_5(5,4)",
+   "k": 92,
+   "d_plane_heuristic": 8,
+   "certified_true_d": 5,
+   "sample_witness": [[1, 1], [2, 4], [4, 2], [315, 4], [624, 1]],
+   "lesson": "Coordinate permutation groups (S_4, A_4) have high-dimensional fixed subspaces collapsing shortened parity checks; affine groups with no common fixed point avoid this obstruction."
+  }
+ ],
+ "non_triorthogonal_space_controls": [
+  {"p": 3, "m": 3, "r": 2, "bound_3r": 6, "m_p_minus_1": 6, "triorthogonal": false},
+  {"p": 5, "m": 3, "r": 4, "bound_3r": 12, "m_p_minus_1": 12, "triorthogonal": false},
+  {"p": 7, "m": 2, "r": 4, "bound_3r": 12, "m_p_minus_1": 12, "triorthogonal": false}
+ ]
+}

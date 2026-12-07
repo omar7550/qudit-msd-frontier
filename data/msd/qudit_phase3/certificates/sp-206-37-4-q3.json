@@ -1,0 +1,211 @@
+{
+ "format": "qudit-msd-phase3-certificate 1",
+ "id": "sp-206-37-4-q3",
+ "kind": "baseline",
+ "p": 3,
+ "m": 5,
+ "r": 3,
+ "space_name": "RM_3(3,5)",
+ "n": 206,
+ "k": 37,
+ "d": 4,
+ "d_lower": 4,
+ "d_upper": 4,
+ "distance_exact": true,
+ "d_X_lower": 17,
+ "A_d": 880,
+ "certified_L_d": "10422/37",
+ "enumerate_to": 4,
+ "gamma": {
+  "lower": "1.238523580777",
+  "upper": "1.238523580778",
+  "places": 12
+ },
+ "exact_inequalities": {
+  "gamma_lt_1": false,
+  "gamma_lt_0_84": false,
+  "gamma_lt_0_852160": false,
+  "gamma_lt_1_184424": false,
+  "gamma_lt_1_20": false
+ },
+ "columns_1idx": [
+  5,
+  10,
+  13,
+  15,
+  23,
+  25,
+  37,
+  51,
+  55,
+  58,
+  62,
+  67,
+  78,
+  80,
+  85,
+  86,
+  93,
+  94,
+  95,
+  110,
+  113,
+  123,
+  137,
+  142,
+  146,
+  155,
+  166,
+  169,
+  180,
+  181,
+  182,
+  199,
+  203,
+  207,
+  208,
+  223,
+  228
+ ],
+ "symmetry": null,
+ "witness": [
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   238,
+   1
+  ],
+  [
+   242,
+   2
+  ]
+ ],
+ "source": "Saha-Prakash arXiv:2510.10852v1 Table 3 & Appendix C Eq. 73",
+ "expected_A_d": 880,
+ "published_L_d": null,
+ "python_checks": {
+  "space": {
+   "N": 243,
+   "dim": 51,
+   "rank": 51,
+   "max_triorthogonal_degree": 3,
+   "rows": 51,
+   "pairs_checked": 1326,
+   "pair_sums_nonzero": 0,
+   "triples_checked": 23426,
+   "triple_sums_nonzero": 0
+  },
+  "k": 37,
+  "n": 206,
+  "rho": 14,
+  "rank_on_punctures": 37,
+  "rank_G0": 14,
+  "punctured_triorthogonality": {
+   "rows": 51,
+   "logical_rows": 37,
+   "pairs_checked": 1326,
+   "pair_violations": 0,
+   "triples_checked": 23426,
+   "triple_violations": 0,
+   "x_logicals_inside_dual_of_g0": true
+  },
+  "dual": {
+   "degree": 6,
+   "min_distance": 9
+  },
+  "rm_min_distance": 54,
+  "symmetry_verified": null,
+  "witness_check": {
+   "weight": 4,
+   "canonical": true,
+   "in_dual_of_g0": true,
+   "logical_action_nonzero_entries": 27,
+   "is_nontrivial_logical": true
+  },
+  "min_words_checked": 440,
+  "all_min_words_valid_nontrivial": true
+ },
+ "engines": {
+  "cflags": [
+   "-std=c11",
+   "-O3",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-DNDEBUG",
+   "-fsanitize=undefined",
+   "-fno-sanitize-recover=all",
+   "-pthread"
+  ],
+  "threads": 2,
+  "engine_hash": {
+   "source_sha256": "66d12c7b29764843fbc6f8e0d902333badfc566f2df71a6ff05ec9feb8f2f3a2",
+   "seconds": 0.01,
+   "header": {
+    "p": 3,
+    "m": 5,
+    "r": 3,
+    "N": 243,
+    "dim": 51,
+    "k": 37,
+    "n": 206,
+    "rho": 14
+   },
+   "group": null,
+   "orbit_cert": null,
+   "triorth": {
+    "pairs": 1326,
+    "triples": 23426,
+    "bad_pairs": 0,
+    "bad_triples": 0
+   },
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 880
+   },
+   "words_count": 440,
+   "min_weight_found": 4,
+   "words_sha256": "673830af69f357e61e07945e7b30b834c346687e260be0362d3bb32f0180f254"
+  },
+  "engine_sort": {
+   "source_sha256": "1a8b8a0723d4381c5f8a1738641df96954d04b3f3eaa6fe4380ebd373c65f16b",
+   "seconds": 0.01,
+   "header": {
+    "p": 3,
+    "m": 5,
+    "r": 3,
+    "N": 243,
+    "dim": 51,
+    "k": 37,
+    "n": 206,
+    "rho": 14
+   },
+   "group": null,
+   "orbit_cert": null,
+   "triorth": {
+    "pairs": 1326,
+    "triples": 23426,
+    "bad_pairs": 0,
+    "bad_triples": 0
+   },
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 880
+   },
+   "words_count": 440,
+   "min_weight_found": 4,
+   "words_sha256": "673830af69f357e61e07945e7b30b834c346687e260be0362d3bb32f0180f254"
+  },
+  "engines_agree": true
+ }
+}
