@@ -1,0 +1,141 @@
+{
+ "format": "qudit-msd-phase2-prior-art 1",
+ "read_on": "2026-12-04",
+ "papers": {
+  "saha_prakash_2025": {
+   "arxiv": "2510.10852v1",
+   "journal": "Phys. Rev. A 113, 042405 (2026)",
+   "title": "Sublogarithmic Distillation in all Prime Dimensions using Punctured Reed-Muller Codes",
+   "authors": "Tanay Saha and Shiroman Prakash",
+   "published": "2025-10-12",
+   "definition_1": "Classical triorthogonal space over F_p: all pair products and all triple products of rows sum to zero modulo p (unit weights c_i = 1).",
+   "distance_convention": "Section 2 & Theorem 3: d = d(G_0^perp), the smallest number of F_p-linearly dependent columns of the shortened matrix G_0.",
+   "table_3_p5_best": {
+    "space": "RM_5(5,4)",
+    "n": 519,
+    "k": 106,
+    "d": 5,
+    "A_d": 2180,
+    "gamma_printed": "0.99"
+   },
+   "analytic_manhattan_p7_n2401_sample": {
+    "n": 2331,
+    "k": 70,
+    "d": 9,
+    "gamma_printed": "1.595"
+   }
+  },
+  "golowich_guruswami_2024": {
+   "arxiv": "2408.09254",
+   "title": "Asymptotically Good Quantum Codes with Transversal Non-Clifford Gates",
+   "authors": "Louis Golowich and Venkatesan Guruswami",
+   "published": "2024-08-17",
+   "relevance": "Asymptotically good quantum codes with transversal non-Clifford gates (constant rate and linear distance as n -> infinity, complementary to small finite-block punctured RM factories)."
+  },
+  "prakash_2026": {
+   "arxiv": "2612.00419v1",
+   "title": "Asymptotically good qutrit codes with a transversal single-qutrit non-Clifford gate",
+   "authors": "Shiroman Prakash",
+   "published": "2026-11-30",
+   "relevance": "Asymptotically good qutrit codes with transversal single-qutrit non-Clifford gates (asymptotic regime, distinct from finite-block punctured RM distillation)."
+  }
+ },
+ "phase1_local": {
+  "repo_branch_commit": "0e6287e5",
+  "note": "docs/qudit_msd_q5_q3_frontier_note.md",
+  "p5_best": {
+   "id": "q5-526-99-7",
+   "space": "RM_5(5,4)",
+   "n": 526,
+   "k": 99,
+   "d": 7,
+   "A_d": 5700,
+   "gamma_lower": "0.858303433698",
+   "gamma_upper": "0.858303433699"
+  },
+  "p5_other_records": [
+   {"id": "q5-527-98-7", "n": 527, "k": 98, "d": 7},
+   {"id": "q5-522-103-6", "n": 522, "k": 103, "d": 6, "A_d": 6620},
+   {"id": "q5-525-100-6", "n": 525, "k": 100, "d": 6, "A_d": 188},
+   {"id": "q5-518-107-5-a", "n": 518, "k": 107, "d": 5, "A_d": 10332},
+   {"id": "q5-518-107-5-b", "n": 518, "k": 107, "d": 5, "A_d": 10124}
+  ]
+ },
+ "repository": {
+  "name": "hlammiv/qudit_msd_search",
+  "url": "https://github.com/hlammiv/qudit_msd_search",
+  "commit": "2e8f6dcd2c4608110c5c04ae6c83d03f5d06b1fd",
+  "commit_date": "2026-12-03T18:31:03Z",
+  "files": {
+   "RESULTS.md": "26729d155a1916539d7af3ee4b0472e1aa5a5b5a",
+   "PERFORMANCE.md": "bcce7a95b75d765f38a4287efffa123dfacfc2e0",
+   "SMALL_CODES.md": "0cf3a5758d67ee9ca9a8f147fd993764af7b6a5e",
+   "COVERAGE.md": "8276ae7037c3e80a5159f714c1ceef14028d6a77",
+   "CERTIFY_P7.md": "e693b42212a34a029abf13734bf590253044aaff",
+   "WEIGHTED_SUPPORTS.md": "d81f37d63831813974bd9dd1bb67a0d6d118627d",
+   "qmsd/data/catalog/imported-p11-n100-k21-20afd92fd535.json": "4905025e96b052febd9169e0dffe5d9b48bf7d5f",
+   "qmsd/data/catalog/imported-p13-n145-k24-74cc1dfb13cd.json": "b74d618b78baf42793d5676e122910dae2543dd2",
+   "runs/weighted/p7_m3_scores_2026-10-26.json": "485ea52871f0109a8d02ac150e39f223f6e76f14"
+  },
+  "files_note": "git blob SHA-1 identifiers of files read at commit 2e8f6dcd2c4608110c5c04ae6c83d03f5d06b1fd on 2026-12-04",
+  "best_per_space": {
+   "RM_5(5,4)": {
+    "best_gamma_code": [519, 106, 5],
+    "gamma_printed": "0.987",
+    "other_codes": [[519, 106, 5], [555, 70, 3], [590, 35, 6], [610, 15, 9], [620, 5, 12], [624, 1, 14]]
+   },
+   "RM_7(5,3)": {
+    "best_gamma_code": [319, 24, 5],
+    "gamma_printed": "1.6075",
+    "note": "Unit-charge RM_7(5,3) baseline in PERFORMANCE.md & runs/weighted/p7_m3_scores_2026-10-26.json. Weighted m=3 ellipsoid reaches [[263,24,5]]_7 (gamma=1.4875); larger m=4 codes reach [[2093,308,5]]_7 (unit, gamma=1.19) and [[1745,271,7]]_7 (weighted sphere, gamma=0.957).",
+    "other_codes": [[319, 24, 5]]
+   },
+   "RM_11(6,2)": {
+    "best_gamma_code": [100, 21, 4],
+    "gamma_printed": "1.126",
+    "note": "Best small-block p=11 code in RESULTS.md section 2 and SMALL_CODES.md (N=121). A much larger m=4 cubic level-set code [[13332,1309,22]]_11 achieves gamma=0.751.",
+    "other_codes": [
+     [120, 1, 7],
+     [118, 3, 6],
+     [117, 4, 6],
+     [115, 6, 6],
+     [113, 8, 6],
+     [111, 10, 6],
+     [109, 12, 5],
+     [107, 14, 5],
+     [105, 16, 4],
+     [103, 18, 4],
+     [102, 19, 4],
+     [101, 20, 4],
+     [100, 21, 4],
+     [99, 22, 3],
+     [98, 23, 3],
+     [97, 24, 3],
+     [96, 25, 2],
+     [95, 26, 2]
+    ]
+   },
+   "RM_13(7,2)": {
+    "best_gamma_code": [145, 24, 5],
+    "gamma_printed": "1.118",
+    "note": "Best small-block p=13 code in RESULTS.md section 2 and SMALL_CODES.md (N=169). RESULTS.md section 9 explicitly lists [[143,26,5]]_13 (gamma 1.059) as an unrealised open item (600 + 3000 trials at k=26 all gave d=4). A much larger m=4 quartic level-set code [[26287,2274,>=13]]_13 achieves gamma<=0.9543.",
+    "other_codes": [
+     [166, 3, 7],
+     [163, 6, 6],
+     [153, 16, 5],
+     [151, 18, 5],
+     [149, 20, 5],
+     [148, 21, 5],
+     [147, 22, 5],
+     [145, 24, 5],
+     [144, 25, 4],
+     [143, 26, 4],
+     [142, 27, 4],
+     [141, 28, 4],
+     [139, 30, 3],
+     [137, 32, 3]
+    ]
+   }
+  }
+ }
+}

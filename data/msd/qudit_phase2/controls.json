@@ -1,0 +1,25 @@
+{
+ "thread_creation_fault": {
+  "control": "pthread_create replaced by a function returning EAGAIN (LD_PRELOAD)",
+  "input": "hlammiv-100-21-4-q11",
+  "engines": [
+   {
+    "engine": "engine_hash",
+    "clean_exit_status": 0,
+    "clean_has_result_line": true,
+    "faulted_exit_status": 3,
+    "faulted_has_result_line": false,
+    "faulted_reports_thread_failure": true
+   },
+   {
+    "engine": "engine_sort",
+    "clean_exit_status": 0,
+    "clean_has_result_line": true,
+    "faulted_exit_status": 3,
+    "faulted_has_result_line": false,
+    "faulted_reports_thread_failure": true
+   }
+  ],
+  "fail_closed": true
+ }
+}

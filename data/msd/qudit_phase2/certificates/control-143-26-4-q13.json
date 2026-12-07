@@ -1,0 +1,150 @@
+{
+ "id": "control-143-26-4-q13",
+ "role": "control",
+ "source": "failing d=5 candidate on RM_13(7,2) (26,4)-arc seed 17; true d=4",
+ "code": "[[143,26,4]]_13",
+ "p": 13,
+ "m": 2,
+ "r": 7,
+ "N": 169,
+ "k": 26,
+ "n": 143,
+ "d": 4,
+ "puncture_columns_1indexed": [6, 7, 16, 24, 27, 33, 37, 40, 60, 61, 68, 71, 85, 91, 96, 98, 101, 102, 107, 117, 119, 123, 143, 157, 167, 169],
+ "puncture_sha256": "fd80c248ea19ad1c8046370697fb1ffa0869f8f4a972ec438ffb4f97f5cfc69f",
+ "enumerate_to": 4,
+ "engines": [
+  {
+   "engine": "engine_hash",
+   "source_sha256": "5d07c95b86358e22ac0abcd6bc1a1efcf573004a0dba197969c39ea80dc1b943",
+   "max_weight": 4,
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 12
+   },
+   "result": "min_weight 4",
+   "words": 1,
+   "words_sha256": "2429a506ec84b44a739a908fac4918762a6744da5610058f37aeaf66e835692d",
+   "header": {
+    "p": 13,
+    "m": 2,
+    "r": 7,
+    "N": 169,
+    "dim": 36,
+    "k": 26,
+    "rank_S": 26
+   },
+   "threads": 3,
+   "seconds": 0.01
+  },
+  {
+   "engine": "engine_sort",
+   "source_sha256": "eb3cc0761b2e12ad514886b04ea17921a0f5f036c26aa761aa94a05b18c2701c",
+   "max_weight": 4,
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 12
+   },
+   "result": "min_weight 4",
+   "words": 1,
+   "words_sha256": "2429a506ec84b44a739a908fac4918762a6744da5610058f37aeaf66e835692d",
+   "header": {
+    "p": 13,
+    "m": 2,
+    "r": 7,
+    "N": 169,
+    "dim": 36,
+    "k": 26,
+    "rank_S": 26
+   },
+   "threads": 3,
+   "seconds": 0.01
+  }
+ ],
+ "engines_agree": true,
+ "minimum_weight_words": [
+  [[5, 1], [14, 9], [69, 11], [113, 3]]
+ ],
+ "A_d": 12,
+ "A_d_exact": true,
+ "witness_detection": [
+  {
+   "engine": "engine_hash",
+   "mode": "full enumeration",
+   "found_weight_d_word": true
+  },
+  {
+   "engine": "engine_sort",
+   "mode": "full enumeration",
+   "found_weight_d_word": true
+  }
+ ],
+ "witness": [[5, 1], [14, 9], [69, 11], [113, 3]],
+ "checks": {
+  "space": {
+   "N": 169,
+   "dim": 36,
+   "rank": 36,
+   "max_triorthogonal_degree": 7,
+   "rows": 36,
+   "pairs_checked": 666,
+   "pair_sums_nonzero": 0,
+   "triples_checked": 8436,
+   "triple_sums_nonzero": 0
+  },
+  "rank_on_punctures": 26,
+  "rho": 10,
+  "rank_G0": 10,
+  "g0_self_orthogonal": true,
+  "g1_orthogonal_to_g0": true,
+  "punctured": {
+   "rows": 36,
+   "logical_rows": 26,
+   "pairs_checked": 666,
+   "pair_violations": 0,
+   "triples_checked": 8436,
+   "triple_violations": 0,
+   "x_logicals_inside_dual_of_g0": true
+  },
+  "dual": {
+   "degree": 16,
+   "min_distance": 9
+  },
+  "rm_min_distance": 78,
+  "witness": {
+   "weight": 4,
+   "in_dual_of_g0": true,
+   "canonical": true,
+   "logical_action_nonzero_entries": 24
+  },
+  "minimum_words": {
+   "count": 1,
+   "all_in_dual_of_g0": true,
+   "all_canonical_and_distinct": true,
+   "all_nontrivial_logical": true
+  }
+ },
+ "gamma": {
+  "lower": "1.229715809318",
+  "upper": "1.229715809319",
+  "places": 12,
+  "decimal_100": "1.2297158093186486280996815233628964793516157628408840356564008228631653098600091763547456496434502444"
+ },
+ "d_x_lower_bound": 52,
+ "verdict": {
+  "triorthogonal_space": true,
+  "ranks": true,
+  "g0_g1_orthogonality": true,
+  "punctured_triorthogonal_matrix": true,
+  "no_word_below_d_both_engines": true,
+  "weight_d_logical_word_verified": true,
+  "weight_d_word_found_by_both_engines": true,
+  "d_below_dual_rm_distance": true,
+  "A_d_exact_and_consistent": true,
+  "distance_exact": true
+ }
+}

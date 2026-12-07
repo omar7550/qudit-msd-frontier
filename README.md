@@ -91,3 +91,22 @@ uv run python scripts/qudit_msd/certify.py check --replay
 ## License
 
 MIT License — see [`LICENSE`](LICENSE).
+
+## Phase 2 Frontier Extension (10 New Codes Across $p \in \{5, 7, 11, 13\}$)
+
+Phase 2 extends the dual-engine exact-certified punctured Reed-Muller frontier across `RM_5(5,4)`, `RM_7(5,3)`, `RM_11(6,2)`, and `RM_13(7,2)` with **10 new unit-charge codes** (all strictly undominated by prior published same-space codes; within the Phase 2 batch, `[[142,27,5]]_13` dominates `[[143,26,5]]_13` and `[[147,22,6]]_13` dominates `[[148,21,6]]_13`), plus 5 baseline reproductions and 1 failing candidate control:
+
+| Certificate | Code | Space | $\gamma$ (exact lower) | $\gamma \le$ | $A_d$ | $d_X \ge$ |
+|---|---|---|---:|---:|---:|---:|
+| `q5-525-100-7` | `[[525, 100, 7]]_5` | `RM_5(5,4)` | `0.852160...` | `0.8522` | not counted (enum $\le 6$) | `7` |
+| `q7-313-30-5` | `[[313, 30, 5]]_7` | `RM_7(5,3)` | `1.457034...` | `1.4571` | `2,826` | `68` |
+| `q7-296-47-4` | `[[296, 47, 4]]_7` | `RM_7(5,3)` | `1.327432...` | `1.3275` | `11,352` | `51` |
+| `q11-109-12-6` | `[[109, 12, 6]]_11` | `RM_11(6,2)` | `1.231438...` | `1.2315` | `75,960` | `43` |
+| `q11-102-19-5` | `[[102, 19, 5]]_11` | `RM_11(6,2)` | `1.044174...` | `1.0442` | `30,140` | `36` |
+| `q13-155-14-7` | `[[155, 14, 7]]_13` | `RM_13(7,2)` | `1.235600...` | `1.2357` | not counted (enum $\le 6$) | `64` |
+| `q13-147-22-6` | `[[147, 22, 6]]_13` | `RM_13(7,2)` | `1.060069...` | `1.0601` | `153,732` | `56` |
+| `q13-148-21-6` | `[[148, 21, 6]]_13` | `RM_13(7,2)` | `1.089816...` | `1.0899` | `141,120` | `57` |
+| `q13-142-27-5` | `[[142, 27, 5]]_13` | `RM_13(7,2)` | `1.031409...` | `1.0315` | `57,144` | `51` |
+| `q13-143-26-5` | `[[143, 26, 5]]_13` | `RM_13(7,2)` | `1.059219...` | `1.0593` | `44,952` | `52` |
+
+See [`docs/qudit_msd_phase2_note.md`](docs/qudit_msd_phase2_note.md) for the complete Phase 2 technical note, oval-ceiling proof ($k \le p + 1$ at $d = r$ for odd $p$), baseline reproductions, and scope notes.

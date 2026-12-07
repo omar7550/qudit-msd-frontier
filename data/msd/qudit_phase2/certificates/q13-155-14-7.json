@@ -1,0 +1,151 @@
+{
+ "id": "q13-155-14-7",
+ "role": "record",
+ "source": "(14,2)-arc (oval ceiling) search in AG(2,13) on RM_13(7,2)",
+ "code": "[[155,14,7]]_13",
+ "p": 13,
+ "m": 2,
+ "r": 7,
+ "N": 169,
+ "k": 14,
+ "n": 155,
+ "d": 7,
+ "puncture_columns_1indexed": [7, 11, 23, 24, 38, 46, 60, 61, 73, 77, 94, 101, 146, 152],
+ "puncture_sha256": "91c095486ea875ba871ea2b6acc7421ba46962801a56c5047db11e87e6442362",
+ "enumerate_to": 6,
+ "engines": [
+  {
+   "engine": "engine_hash",
+   "source_sha256": "5d07c95b86358e22ac0abcd6bc1a1efcf573004a0dba197969c39ea80dc1b943",
+   "max_weight": 6,
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "result": "none_up_to 6",
+   "words": 0,
+   "words_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "header": {
+    "p": 13,
+    "m": 2,
+    "r": 7,
+    "N": 169,
+    "dim": 36,
+    "k": 14,
+    "rank_S": 14
+   },
+   "threads": 3,
+   "seconds": 2.5
+  },
+  {
+   "engine": "engine_sort",
+   "source_sha256": "eb3cc0761b2e12ad514886b04ea17921a0f5f036c26aa761aa94a05b18c2701c",
+   "max_weight": 6,
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "result": "none_up_to 6",
+   "words": 0,
+   "words_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "header": {
+    "p": 13,
+    "m": 2,
+    "r": 7,
+    "N": 169,
+    "dim": 36,
+    "k": 14,
+    "rank_S": 14
+   },
+   "threads": 3,
+   "seconds": 4.04
+  }
+ ],
+ "engines_agree": true,
+ "A_d": null,
+ "A_d_exact": false,
+ "witness_detection": [
+  {
+   "engine": "engine_hash",
+   "mode": "partial run: --early",
+   "found_weight_d_word": true,
+   "word": [[1, 1], [14, 2], [27, 8], [40, 5], [53, 2], [92, 6], [131, 2]],
+   "seconds": 0.42,
+   "word_verified": true
+  },
+  {
+   "engine": "engine_sort",
+   "mode": "partial run: --stop-on-word",
+   "found_weight_d_word": true,
+   "word": [[1, 1], [51, 7], [88, 10], [117, 8], [133, 3], [154, 6], [162, 4]],
+   "seconds": 206.83,
+   "word_verified": true
+  }
+ ],
+ "witness": [[1, 1], [14, 2], [27, 8], [40, 5], [53, 2], [92, 6], [131, 2]],
+ "checks": {
+  "space": {
+   "N": 169,
+   "dim": 36,
+   "rank": 36,
+   "max_triorthogonal_degree": 7,
+   "rows": 36,
+   "pairs_checked": 666,
+   "pair_sums_nonzero": 0,
+   "triples_checked": 8436,
+   "triple_sums_nonzero": 0
+  },
+  "rank_on_punctures": 14,
+  "rho": 22,
+  "rank_G0": 22,
+  "g0_self_orthogonal": true,
+  "g1_orthogonal_to_g0": true,
+  "punctured": {
+   "rows": 36,
+   "logical_rows": 14,
+   "pairs_checked": 666,
+   "pair_violations": 0,
+   "triples_checked": 8436,
+   "triple_violations": 0,
+   "x_logicals_inside_dual_of_g0": true
+  },
+  "dual": {
+   "degree": 16,
+   "min_distance": 9
+  },
+  "rm_min_distance": 78,
+  "witness": {
+   "weight": 7,
+   "in_dual_of_g0": true,
+   "canonical": true,
+   "logical_action_nonzero_entries": 14
+  }
+ },
+ "gamma": {
+  "lower": "1.235600620342",
+  "upper": "1.235600620343",
+  "places": 12,
+  "decimal_100": "1.2356006203427447419649371658961077631555963916186274705544986725131508420657492884985688522067869680"
+ },
+ "d_x_lower_bound": 64,
+ "verdict": {
+  "triorthogonal_space": true,
+  "ranks": true,
+  "g0_g1_orthogonality": true,
+  "punctured_triorthogonal_matrix": true,
+  "no_word_below_d_both_engines": true,
+  "weight_d_logical_word_verified": true,
+  "weight_d_word_found_by_both_engines": true,
+  "d_below_dual_rm_distance": true,
+  "A_d_exact_and_consistent": null,
+  "distance_exact": true
+ }
+}

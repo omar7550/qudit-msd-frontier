@@ -1,0 +1,151 @@
+{
+ "id": "p1-526-99-7-q5",
+ "role": "baseline",
+ "source": "Phase 1 commit 0e6287e5 (q5-526-99-7)",
+ "code": "[[526,99,7]]_5",
+ "p": 5,
+ "m": 4,
+ "r": 5,
+ "N": 625,
+ "k": 99,
+ "n": 526,
+ "d": 7,
+ "puncture_columns_1indexed": [1, 2, 3, 9, 16, 17, 32, 36, 48, 50, 58, 60, 65, 74, 104, 105, 108, 117, 118, 126, 131, 148, 151, 155, 158, 161, 168, 173, 177, 184, 186, 205, 209, 230, 238, 248, 249, 252, 253, 269, 274, 276, 280, 289, 294, 296, 300, 306, 309, 312, 322, 330, 335, 341, 354, 359, 362, 364, 371, 373, 375, 379, 389, 396, 414, 417, 429, 430, 443, 446, 463, 476, 478, 486, 487, 489, 491, 500, 513, 519, 520, 522, 523, 524, 525, 536, 546, 549, 550, 561, 565, 568, 587, 589, 595, 598, 605, 613, 619],
+ "puncture_sha256": "caf3ac170c2869a42fd6155e4a10ba4318784849b02b98eaa9cb91a5ab31ad16",
+ "enumerate_to": 6,
+ "engines": [
+  {
+   "engine": "engine_hash",
+   "source_sha256": "5d07c95b86358e22ac0abcd6bc1a1efcf573004a0dba197969c39ea80dc1b943",
+   "max_weight": 6,
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "result": "none_up_to 6",
+   "words": 0,
+   "words_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "header": {
+    "p": 5,
+    "m": 4,
+    "r": 5,
+    "N": 625,
+    "dim": 122,
+    "k": 99,
+    "rank_S": 99
+   },
+   "threads": 3,
+   "seconds": 16.68
+  },
+  {
+   "engine": "engine_sort",
+   "source_sha256": "eb3cc0761b2e12ad514886b04ea17921a0f5f036c26aa761aa94a05b18c2701c",
+   "max_weight": 6,
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "result": "none_up_to 6",
+   "words": 0,
+   "words_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "header": {
+    "p": 5,
+    "m": 4,
+    "r": 5,
+    "N": 625,
+    "dim": 122,
+    "k": 99,
+    "rank_S": 99
+   },
+   "threads": 3,
+   "seconds": 25.8
+  }
+ ],
+ "engines_agree": true,
+ "A_d": null,
+ "A_d_exact": false,
+ "witness_detection": [
+  {
+   "engine": "engine_hash",
+   "mode": "partial run: --early",
+   "found_weight_d_word": true,
+   "word": [[76, 1], [255, 3], [301, 3], [329, 2], [352, 2], [554, 1], [577, 3]],
+   "seconds": 0.42,
+   "word_verified": true
+  },
+  {
+   "engine": "engine_sort",
+   "mode": "partial run: --stop-on-word",
+   "found_weight_d_word": true,
+   "word": [[25, 1], [124, 1], [149, 3], [424, 1], [532, 1], [603, 2], [617, 3]],
+   "seconds": 0.33,
+   "word_verified": true
+  }
+ ],
+ "witness": [[76, 1], [255, 3], [301, 3], [329, 2], [352, 2], [554, 1], [577, 3]],
+ "checks": {
+  "space": {
+   "N": 625,
+   "dim": 122,
+   "rank": 122,
+   "max_triorthogonal_degree": 5,
+   "rows": 122,
+   "pairs_checked": 7503,
+   "pair_sums_nonzero": 0,
+   "triples_checked": 310124,
+   "triple_sums_nonzero": 0
+  },
+  "rank_on_punctures": 99,
+  "rho": 23,
+  "rank_G0": 23,
+  "g0_self_orthogonal": true,
+  "g1_orthogonal_to_g0": true,
+  "punctured": {
+   "rows": 122,
+   "logical_rows": 99,
+   "pairs_checked": 7503,
+   "pair_violations": 0,
+   "triples_checked": 310124,
+   "triple_violations": 0,
+   "x_logicals_inside_dual_of_g0": true
+  },
+  "dual": {
+   "degree": 10,
+   "min_distance": 15
+  },
+  "rm_min_distance": 100,
+  "witness": {
+   "weight": 7,
+   "in_dual_of_g0": true,
+   "canonical": true,
+   "logical_action_nonzero_entries": 9
+  }
+ },
+ "gamma": {
+  "lower": "0.858303433698",
+  "upper": "0.858303433699",
+  "places": 12,
+  "decimal_100": "0.8583034336985948542630176996733156019252811833312905348979990962964906701233677944964657791270220225"
+ },
+ "d_x_lower_bound": 7,
+ "verdict": {
+  "triorthogonal_space": true,
+  "ranks": true,
+  "g0_g1_orthogonality": true,
+  "punctured_triorthogonal_matrix": true,
+  "no_word_below_d_both_engines": true,
+  "weight_d_logical_word_verified": true,
+  "weight_d_word_found_by_both_engines": true,
+  "d_below_dual_rm_distance": true,
+  "A_d_exact_and_consistent": null,
+  "distance_exact": true
+ }
+}
