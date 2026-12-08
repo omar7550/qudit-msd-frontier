@@ -137,3 +137,17 @@ Phase 4 certifies **4 new symmetry-reduced unit-charge punctured Reed-Muller tri
 | `q13-1860-337-6` | `[[1860, 337, 6]]_13` | `RM_13(11,3)` | exact $d = 6$ | `0.953391828364` ($< 0.954$) | $(C_4 \times C_4) \rtimes C_3$ (order 48) |
 
 Scope summary: `[[2100, 301, >=7]]_7` is the first compact ($n \le 2,100$, $m = 4$) single-species unit-charge sub-1.00 factory at $p = 7$ ($45.9\text{M}\times$ shorter than Saha & Prakash Theorem 5 Table 2's $m = 13$ factory `[[96448935471, 440074936, 231]]_7`); `[[1127, 204, 6]]_11` and `[[1860, 337, 6]]_13` achieve $\gamma < 0.954$ in compact $m = 3$ blocks ($11.83\times$ and $14.13\times$ shorter than the published $m = 4$ level-set codes `n = 13,332` and `n = 26,287`, with `q13-1860-337-6` tightening the certified upper bound relative to `[[26287, 2274, >=13]]_13` at $d_{\text{lower}} = 13$). See [`docs/qudit_msd_phase4_note.pdf`](docs/qudit_msd_phase4_note.pdf) for full details.
+
+## Phase 5 Frontier Extension (Compact $m = 2$, $n \le 400$ Sub-0.80 & Sub-0.79 Exact $d = 7$ Factories at $p \in \{17, 19\}$)
+
+Phase 5 closes the previously uncertified compact $m = 2$ ($n \le 400$) single-species unit-charge frontier at $p \in \{17, 19\}$ with **5 new dual-engine exact-certified $d = 7$ factories** across four distinct scalar-free affine symmetry families (plus 4 verbatim published baselines over $p \in \{3, 5, 11, 13\}$ with zero symmetry reduction), independently verified by two source-staged C11+UBSan engines (`scripts/qudit_msd_phase5_engine_hash.c` and `scripts/qudit_msd_phase5_engine_sort.c`):
+
+| Certificate | Code | Space | Distance Cert | $d_X \ge$ | $\gamma$ (12-dec upper) | Symmetry |
+|---|---|---|---|---:|---:|---|
+| `q19-297-64-7` | `[[297, 64, 7]]_19` | `RM_19(11,2)` | exact $d = 7$ | `88` | `0.788756385380` ($< 0.79$) | `diag(g^2, g^4)_C9` (order 9) |
+| `q19-298-63-7-c9` | `[[298, 63, 7]]_19` | `RM_19(11,2)` | exact $d = 7$ | `89` | `0.798576830934` ($< 0.80$) | `diag(g^2, g^4)_C9` (order 9) |
+| `q19-298-63-7-hyp` | `[[298, 63, 7]]_19` | `RM_19(11,2)` | exact $d = 7$ | `89` | `0.798576830934` ($< 0.80$) | `diag(g^2, g^16)_C9` (order 9) |
+| `q17-238-51-7` | `[[238, 51, 7]]_17` | `RM_17(10,2)` | exact $d = 7$ | `68` | `0.791632153055` ($< 0.80$) | $C_3 \rtimes C_2$ (order 6) |
+| `q17-240-49-7` | `[[240, 49, 7]]_17` | `RM_17(10,2)` | exact $d = 7$ | `70` | `0.816491257833` | `diag(g, g^6)_C16` (order 16) |
+
+Scope summary: All 5 codes strictly beat the published compact $m = 2$ unit-charge records (`[[237, 52, 6]]_17` at `0.846551` and `[[296, 65, 6]]_19` at `0.846080`), with four of the five breaking cleanly below `0.80` (reaching `0.788756385380 < 0.79` at $p = 19$ and `0.791632153055 < 0.80` at $p = 17$) at $>300\times$ smaller block length than $m = 4$ level-set codes (`n = 78,455` and `n = 123,284`). See [`docs/qudit_msd_phase5_note.pdf`](docs/qudit_msd_phase5_note.pdf) for full details.
