@@ -1,0 +1,238 @@
+{
+ "format": "qudit-msd-phase4-prior-art 1",
+ "read_on": "2026-12-06",
+ "papers": {
+  "saha_prakash_2025": {
+   "arxiv": "2510.10852v1",
+   "journal": "Phys. Rev. A 113, 042405 (2026)",
+   "title": "Sublogarithmic Distillation in all Prime Dimensions using Punctured Reed-Muller Codes",
+   "authors": "Tanay Saha and Shiroman Prakash",
+   "published": "2025-10-12",
+   "definition_1": "Classical triorthogonal space over F_p: all pair products and all triple products of rows sum to zero modulo p (unit weights c_i = 1).",
+   "distance_convention": "Section 2 and Theorem 3: d = d(G_0^perp), the smallest number of F_p-linearly dependent columns of the shortened matrix G_0.",
+   "table_3_best": {
+    "p3": {
+     "space": "RM_3(3,5)",
+     "n": 206,
+     "k": 37,
+     "d": 4,
+     "A_d": 880,
+     "gamma_printed": "1.24"
+    },
+    "p5": {
+     "space": "RM_5(5,4)",
+     "n": 519,
+     "k": 106,
+     "d": 5,
+     "A_d": 2180,
+     "gamma_printed": "0.99"
+    }
+   },
+   "analytic_manhattan_crossovers": {
+    "p3": "n >= 10^8 for gamma < 1",
+    "p7_sample_m4": {
+     "n": 2331,
+     "k": 70,
+     "d": 9,
+     "gamma_printed": "1.595"
+    },
+    "p7_sub1_table2_m13": {
+     "theorem": "Theorem 5, Table 2",
+     "m": 13,
+     "w": 20,
+     "n": 96448935471,
+     "k": 440074936,
+     "d": 231,
+     "d_times_k": 101657310216,
+     "gamma_lower": "0.990336325938",
+     "gamma_upper": "0.990336325939",
+     "blocklength_ratio_vs_phase4_2100": "45928064.51",
+     "note": "Unit-charge punctured RM code at m=13 (w=20) satisfying 96,448,935,471 < 440,074,936 * 231 = 101,657,310,216 (gamma ~ 0.990336325939), 45,928,064.51x larger in block length than n=2,100."
+    },
+    "p11_sub1_crossover": {
+     "n_approx": 19000000,
+     "gamma_printed": "0.964"
+    },
+    "p17_sub1_crossover": {
+     "n": 77540,
+     "k": 5981,
+     "d": 15
+    }
+   }
+  },
+  "prakash_saha_2024": {
+   "arxiv": "2403.06228v3",
+   "journal": "Quantum 9, 1768 (2025)",
+   "title": "Low Overhead Qutrit Magic State Distillation",
+   "authors": "Shiroman Prakash and Tanay Saha",
+   "published": "2025-06-04",
+   "family": "[[9m - k, k, 2]]_3 for positive integers m and k <= 3m - 2; approaches gamma = 1 from above as m -> infinity at fixed d = 2."
+  },
+  "golowich_guruswami_2024": {
+   "arxiv": "2408.09254",
+   "title": "Asymptotically Good Quantum Codes with Transversal Non-Clifford Gates",
+   "authors": "Louis Golowich and Venkatesan Guruswami",
+   "published": "2024-08-17",
+   "relevance": "Asymptotically good quantum codes with transversal non-Clifford gates (constant rate and linear distance as n -> infinity, complementary to explicit finite-block punctured Reed-Muller factories)."
+  },
+  "prakash_2026": {
+   "arxiv": "2612.00419v1",
+   "title": "Asymptotically good qutrit codes with a transversal single-qutrit non-Clifford gate",
+   "authors": "Shiroman Prakash",
+   "published": "2026-11-30",
+   "relevance": "Asymptotically good qutrit CSS codes via algebraic geometry codes over F_81 mapped to F_3^9 with delta_Z >= 1/54 - 5R/12 (asymptotic constant-overhead regime, distinct from explicit finite-block punctured RM factories)."
+  }
+ },
+ "repositories": {
+  "hlammiv_qudit_msd_search": {
+   "name": "hlammiv/qudit_msd_search",
+   "url": "https://github.com/hlammiv/qudit_msd_search",
+   "commit": "2e8f6dcd2c4608110c5c04ae6c83d03f5d06b1fd",
+   "commit_date": "2026-12-03T18:31:03Z",
+   "best_published_records": {
+    "p5_unit": {
+     "space": "RM_5(5,4)",
+     "n": 519,
+     "k": 106,
+     "d": 5,
+     "gamma_printed": "0.987"
+    },
+    "p7_m3_unit": {
+     "space": "RM_7(5,3)",
+     "n": 319,
+     "k": 24,
+     "d": 5,
+     "gamma_printed": "1.6075"
+    },
+    "p7_m4_unit": {
+     "space": "RM_7(7,4)",
+     "n": 2093,
+     "k": 308,
+     "d": 5,
+     "gamma_printed": "1.1906",
+     "note": "Best published small-block (m=4) unit-charge (single-species) p=7 punctured RM code in hlammiv/qudit_msd_search."
+    },
+    "p7_m4_weighted_multispecies": {
+     "space": "RM_7(7,4)",
+     "n": 1745,
+     "k": 271,
+     "d": 7,
+     "gamma_printed": "0.957",
+     "raw_U_only_exponent": "1.35",
+     "note": "Multi-species weighted sphere-charge support requiring U, U^2, U^3 raw input states; different resource model from single-species unit-charge codes."
+    },
+    "p11_m2_unit": {
+     "space": "RM_11(6,2)",
+     "n": 100,
+     "k": 21,
+     "d": 4,
+     "gamma_printed": "1.126",
+     "note": "Best small-block p=11 code in RESULTS.md Section 2."
+    },
+    "p11_m4_levelset_unit": {
+     "space": "RM_11(13,4)",
+     "n": 13332,
+     "k": 1309,
+     "d": 22,
+     "gamma_printed": "0.751",
+     "note": "Large m=4 cubic zero-set code (n=13332, >11x larger block length than m=3 RM_11(9,3) with N=1331)."
+    },
+    "p13_m2_unit": {
+     "space": "RM_13(7,2)",
+     "n": 145,
+     "k": 24,
+     "d": 5,
+     "gamma_printed": "1.118",
+     "note": "Best small-block p=13 code in RESULTS.md Section 2."
+    },
+    "p13_m4_levelset_unit": {
+     "space": "RM_13(15,4)",
+     "n": 26287,
+     "k": 2274,
+     "d_lower": 13,
+     "d_upper": 33,
+     "gamma_printed": "<=0.954",
+     "gamma_at_d_lower": {
+      "lower": "0.954223177137",
+      "upper": "0.954223177138",
+      "places": 12
+     },
+     "gamma_if_d_ge_14_upper": "0.927427417968",
+     "blocklength_ratio_vs_phase4_1860": "14.1327957",
+     "note": "Large m=4 quartic zero-set code (n=26287, k=2274, 13 <= d <= 33; 14.1327957x larger block length than n=1860 on RM_13(11,3)). Source prints rounded '<=0.954', whereas exact outward enclosure at d_lower=13 is 0.954223177137..0.954223177138 (if true d >= 14, true gamma <= 0.927427417968)."
+    }
+   }
+  },
+  "aanhaislam_qudit_msd_search": {
+   "name": "aanhaislam/qudit_msd_search",
+   "url": "https://github.com/aanhaislam/qudit_msd_search",
+   "commit": "ce8f65ce8846a29b71fac97a23338a9b4a8c6a34",
+   "commit_date": "2026-06-30T11:57:56Z"
+  }
+ },
+ "local_prior_phases": {
+  "phase1_main": {
+   "commit": "0e6287e5",
+   "p5_best": {
+    "id": "q5-526-99-7",
+    "space": "RM_5(5,4)",
+    "n": 526,
+    "k": 99,
+    "d": 7,
+    "gamma_upper": "0.858303433699"
+   }
+  },
+  "phase2": {
+   "p5_best": {
+    "id": "q5-525-100-7",
+    "space": "RM_5(5,4)",
+    "n": 525,
+    "k": 100,
+    "d": 7,
+    "gamma_upper": "0.852160659838"
+   },
+   "p11_best": {
+    "id": "q11-102-19-5",
+    "space": "RM_11(6,2)",
+    "n": 102,
+    "k": 19,
+    "d": 5,
+    "gamma_upper": "1.0442"
+   },
+   "p13_best": {
+    "id": "q13-142-27-5",
+    "space": "RM_13(7,2)",
+    "n": 142,
+    "k": 27,
+    "d": 5,
+    "gamma_upper": "1.0315"
+   }
+  },
+  "phase3": {
+   "p3_best": {
+    "id": "q3-5699-862-7",
+    "space": "RM_3(5,8)",
+    "n": 5699,
+    "k": 862,
+    "d_lower": 7,
+    "gamma_upper": "0.970646424805"
+   },
+   "p5_best": {
+    "id": "q5-532-93-8",
+    "space": "RM_5(5,4)",
+    "n": 532,
+    "k": 93,
+    "d": 8,
+    "gamma_upper": "0.838707874798"
+   },
+   "p7_best": {
+    "id": "q7-2100-301-6",
+    "space": "RM_7(7,4)",
+    "n": 2100,
+    "k": 301,
+    "d_lower": 6,
+    "gamma_upper": "1.084175857489"
+   }
+  }
+ }
+}

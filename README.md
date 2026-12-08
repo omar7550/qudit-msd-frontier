@@ -124,3 +124,16 @@ Phase 3 certifies **5 new symmetry-reduced punctured Reed-Muller triorthogonal f
 | `q7-2100-301-6` | `[[2100, 301, >=6]]_7` | `RM_7(7,4)` | $6 \le d \le 9$ | `1.0842` | $C_{25} \rtimes C_4$ (order 100) |
 
 Note on scope: `[[5699, 862, >=7]]_3` is an explicit compact $n = 5,699$ finite-block sub-1.00 qutrit factory (roughly 11 orders of magnitude shorter than Saha-Prakash `arXiv:2510.10852v1` Table 2's explicit $n \approx 1.85 \times 10^{15}$ Manhattan code `[[1852445880782154, 574308069687, 3510]]_3`). See [`docs/qudit_msd_phase3_note.pdf`](docs/qudit_msd_phase3_note.pdf) for full details.
+
+## Phase 4 Frontier Extension (Finite-Block Sub-1.00 Across All Primes $p \in \{5, 7, 11, 13\}$)
+
+Phase 4 certifies **4 new symmetry-reduced unit-charge punctured Reed-Muller triorthogonal factories achieving $\gamma < 1$ across every prime $p \in \{5, 7, 11, 13\}$** (plus 4 verbatim published baselines, one per prime), verified independently by two strict ISO C11 (`-std=c11 -pedantic-errors -fsanitize=undefined`) exact engines (`scripts/qudit_msd_phase4/engine_hash.c` and `scripts/qudit_msd_phase4/engine_sort.c`):
+
+| Certificate | Code | Space | Distance Cert | $\gamma$ (12-dec upper) | Symmetry |
+|---|---|---|---|---:|---|
+| `q5-531-94-8` | `[[531, 94, 8]]_5` | `RM_5(5,4)` | exact $d = 8$ | `0.832659733043` ($< 0.84$) | $C_3 \rtimes C_2$ (order 6) |
+| `q7-2100-301-7` | `[[2100, 301, >=7]]_7` | `RM_7(7,4)` | $7 \le d \le 10$ | `<= 0.998289854188` ($< 1.00$) | $C_{25} \rtimes C_4$ (order 100) |
+| `q11-1127-204-6` | `[[1127, 204, 6]]_11` | `RM_11(9,3)` | exact $d = 6$ | `0.953919624565` ($< 0.954$) | $C_7 \rtimes C_3$ (order 21) |
+| `q13-1860-337-6` | `[[1860, 337, 6]]_13` | `RM_13(11,3)` | exact $d = 6$ | `0.953391828364` ($< 0.954$) | $(C_4 \times C_4) \rtimes C_3$ (order 48) |
+
+Scope summary: `[[2100, 301, >=7]]_7` is the first compact ($n \le 2,100$, $m = 4$) single-species unit-charge sub-1.00 factory at $p = 7$ ($45.9\text{M}\times$ shorter than Saha & Prakash Theorem 5 Table 2's $m = 13$ factory `[[96448935471, 440074936, 231]]_7`); `[[1127, 204, 6]]_11` and `[[1860, 337, 6]]_13` achieve $\gamma < 0.954$ in compact $m = 3$ blocks ($11.83\times$ and $14.13\times$ shorter than the published $m = 4$ level-set codes `n = 13,332` and `n = 26,287`, with `q13-1860-337-6` tightening the certified upper bound relative to `[[26287, 2274, >=13]]_13` at $d_{\text{lower}} = 13$). See [`docs/qudit_msd_phase4_note.pdf`](docs/qudit_msd_phase4_note.pdf) for full details.

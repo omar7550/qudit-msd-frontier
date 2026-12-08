@@ -1,0 +1,208 @@
+{
+ "format": "qudit-msd-phase4-certificate 1",
+ "id": "hlammiv-319-24-5-q7",
+ "kind": "baseline",
+ "p": 7,
+ "m": 3,
+ "r": 5,
+ "space_name": "RM_7(5,3)",
+ "n": 319,
+ "k": 24,
+ "d": 5,
+ "d_lower": 5,
+ "d_upper": 5,
+ "distance_exact": true,
+ "d_X_lower": 74,
+ "A_d": 1656,
+ "enumerate_to": 5,
+ "gamma": {
+  "lower": "1.607478767866",
+  "upper": "1.607478767867",
+  "places": 12
+ },
+ "exact_inequalities": {
+  "gamma_lt_1": false,
+  "gamma_lt_0_80": false,
+  "gamma_lt_0_83": false,
+  "gamma_lt_0_84": false,
+  "gamma_lt_0_92": false,
+  "gamma_lt_0_954": false,
+  "gamma_lt_0_96": false
+ },
+ "columns_1idx": [
+  14,
+  15,
+  22,
+  26,
+  42,
+  57,
+  67,
+  118,
+  131,
+  145,
+  153,
+  156,
+  168,
+  175,
+  188,
+  202,
+  228,
+  234,
+  235,
+  299,
+  312,
+  318,
+  320,
+  332
+ ],
+ "symmetry": null,
+ "witness": [
+  [
+   1,
+   1
+  ],
+  [
+   8,
+   1
+  ],
+  [
+   29,
+   1
+  ],
+  [
+   36,
+   1
+  ],
+  [
+   43,
+   1
+  ]
+ ],
+ "source": "hlammiv/qudit_msd_search 2e8f6dcd2c46 runs/weighted/p7_m3_scores_2026-10-26.json (unit)",
+ "expected_A_d": 1656,
+ "python_checks": {
+  "space": {
+   "N": 343,
+   "dim": 56,
+   "rank": 56,
+   "max_triorthogonal_degree": 5,
+   "rows": 56,
+   "pairs_checked": 1596,
+   "pair_sums_nonzero": 0,
+   "triples_checked": 30856,
+   "triple_sums_nonzero": 0
+  },
+  "k": 24,
+  "n": 319,
+  "rho": 32,
+  "rank_on_punctures": 24,
+  "rank_G0": 32,
+  "punctured_triorthogonality": {
+   "rows": 56,
+   "logical_rows": 24,
+   "pairs_checked": 1596,
+   "pair_violations": 0,
+   "triples_checked": 30856,
+   "triple_violations": 0,
+   "x_logicals_inside_dual_of_g0": true
+  },
+  "dual": {
+   "degree": 12,
+   "min_distance": 7
+  },
+  "rm_min_distance": 98,
+  "symmetry_verified": null,
+  "witness_check": {
+   "weight": 5,
+   "canonical": true,
+   "in_dual_of_g0": true,
+   "logical_action_nonzero_entries": 2,
+   "is_nontrivial_logical": true
+  },
+  "min_weight_words_checked": {
+   "count": 276,
+   "all_in_dual_of_g0": true,
+   "all_nontrivial_logical": true
+  }
+ },
+ "engines": {
+  "cflags": [
+   "-std=c11",
+   "-pedantic-errors",
+   "-O3",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-DNDEBUG",
+   "-fsanitize=undefined",
+   "-fno-sanitize-recover=all",
+   "-pthread"
+  ],
+  "threads": 6,
+  "engine_hash": {
+   "source_sha256": "c5452fcd8144df29180ea0146132cd8bcc6158efa84b2c47a2de246114a950a2",
+   "seconds": 42.19,
+   "header": {
+    "p": 7,
+    "m": 3,
+    "r": 5,
+    "N": 343,
+    "dim": 56,
+    "k": 24,
+    "n": 319,
+    "rho": 32,
+    "max_w": 5
+   },
+   "group": null,
+   "orbit_cert": null,
+   "triorth": {
+    "pairs": 1596,
+    "triples": 30856,
+    "bad_pairs": 0,
+    "bad_triples": 0
+   },
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1656
+   },
+   "words_count": 276,
+   "words_sha256": "690f356c93db723cc9159ee668b86625aa1570ae84ab227c75ac4223076d93d8"
+  },
+  "engine_sort": {
+   "source_sha256": "9a124dd792dcb0278ebacb7b13b8fb9cd8af8da81574e2c3895dce1ae8130f20",
+   "seconds": 41.07,
+   "header": {
+    "p": 7,
+    "m": 3,
+    "r": 5,
+    "N": 343,
+    "dim": 56,
+    "k": 24,
+    "n": 319,
+    "rho": 32,
+    "max_w": 5
+   },
+   "group": null,
+   "orbit_cert": null,
+   "triorth": {
+    "pairs": 1596,
+    "triples": 30856,
+    "bad_pairs": 0,
+    "bad_triples": 0
+   },
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1656
+   },
+   "words_count": 276,
+   "words_sha256": "690f356c93db723cc9159ee668b86625aa1570ae84ab227c75ac4223076d93d8"
+  },
+  "engines_agree": true
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "format": "qudit-msd-phase4-certificate 1",
+ "id": "hlammiv-145-24-5-q13",
+ "kind": "baseline",
+ "p": 13,
+ "m": 2,
+ "r": 7,
+ "space_name": "RM_13(7,2)",
+ "n": 145,
+ "k": 24,
+ "d": 5,
+ "d_lower": 5,
+ "d_upper": 5,
+ "distance_exact": true,
+ "d_X_lower": 54,
+ "A_d": 24192,
+ "enumerate_to": 5,
+ "gamma": {
+  "lower": "1.117582665461",
+  "upper": "1.117582665462",
+  "places": 12
+ },
+ "exact_inequalities": {
+  "gamma_lt_1": false,
+  "gamma_lt_0_80": false,
+  "gamma_lt_0_83": false,
+  "gamma_lt_0_84": false,
+  "gamma_lt_0_92": false,
+  "gamma_lt_0_954": false,
+  "gamma_lt_0_96": false
+ },
+ "columns_1idx": [
+  4,
+  15,
+  16,
+  17,
+  36,
+  59,
+  62,
+  65,
+  80,
+  81,
+  87,
+  92,
+  93,
+  99,
+  105,
+  115,
+  119,
+  120,
+  123,
+  127,
+  134,
+  142,
+  156,
+  169
+ ],
+ "symmetry": null,
+ "witness": [
+  [
+   1,
+   1
+  ],
+  [
+   29,
+   6
+  ],
+  [
+   43,
+   4
+  ],
+  [
+   57,
+   12
+  ],
+  [
+   71,
+   6
+  ]
+ ],
+ "source": "hlammiv/qudit_msd_search 2e8f6dcd2c46 catalog imported-p13-n145-k24-74cc1dfb13cd",
+ "expected_A_d": 24192,
+ "python_checks": {
+  "space": {
+   "N": 169,
+   "dim": 36,
+   "rank": 36,
+   "max_triorthogonal_degree": 7,
+   "rows": 36,
+   "pairs_checked": 666,
+   "pair_sums_nonzero": 0,
+   "triples_checked": 8436,
+   "triple_sums_nonzero": 0
+  },
+  "k": 24,
+  "n": 145,
+  "rho": 12,
+  "rank_on_punctures": 24,
+  "rank_G0": 12,
+  "punctured_triorthogonality": {
+   "rows": 36,
+   "logical_rows": 24,
+   "pairs_checked": 666,
+   "pair_violations": 0,
+   "triples_checked": 8436,
+   "triple_violations": 0,
+   "x_logicals_inside_dual_of_g0": true
+  },
+  "dual": {
+   "degree": 16,
+   "min_distance": 9
+  },
+  "rm_min_distance": 78,
+  "symmetry_verified": null,
+  "witness_check": {
+   "weight": 5,
+   "canonical": true,
+   "in_dual_of_g0": true,
+   "logical_action_nonzero_entries": 4,
+   "is_nontrivial_logical": true
+  },
+  "min_weight_words_checked": {
+   "count": 2016,
+   "all_in_dual_of_g0": true,
+   "all_nontrivial_logical": true
+  }
+ },
+ "engines": {
+  "cflags": [
+   "-std=c11",
+   "-pedantic-errors",
+   "-O3",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-DNDEBUG",
+   "-fsanitize=undefined",
+   "-fno-sanitize-recover=all",
+   "-pthread"
+  ],
+  "threads": 6,
+  "engine_hash": {
+   "source_sha256": "c5452fcd8144df29180ea0146132cd8bcc6158efa84b2c47a2de246114a950a2",
+   "seconds": 4.52,
+   "header": {
+    "p": 13,
+    "m": 2,
+    "r": 7,
+    "N": 169,
+    "dim": 36,
+    "k": 24,
+    "n": 145,
+    "rho": 12,
+    "max_w": 5
+   },
+   "group": null,
+   "orbit_cert": null,
+   "triorth": {
+    "pairs": 666,
+    "triples": 8436,
+    "bad_pairs": 0,
+    "bad_triples": 0
+   },
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 24192
+   },
+   "words_count": 2016,
+   "words_sha256": "e305bb3372807955583b171e285f735918917329d8ed6045d948921d790e4e40"
+  },
+  "engine_sort": {
+   "source_sha256": "9a124dd792dcb0278ebacb7b13b8fb9cd8af8da81574e2c3895dce1ae8130f20",
+   "seconds": 8.42,
+   "header": {
+    "p": 13,
+    "m": 2,
+    "r": 7,
+    "N": 169,
+    "dim": 36,
+    "k": 24,
+    "n": 145,
+    "rho": 12,
+    "max_w": 5
+   },
+   "group": null,
+   "orbit_cert": null,
+   "triorth": {
+    "pairs": 666,
+    "triples": 8436,
+    "bad_pairs": 0,
+    "bad_triples": 0
+   },
+   "A": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 24192
+   },
+   "words_count": 2016,
+   "words_sha256": "e305bb3372807955583b171e285f735918917329d8ed6045d948921d790e4e40"
+  },
+  "engines_agree": true
+ }
+}

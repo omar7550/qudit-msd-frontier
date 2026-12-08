@@ -1,0 +1,53 @@
+{
+ "format": "qudit-msd-phase4-controls 1",
+ "thread_creation_fault": {
+  "mechanism": "LD_PRELOAD scripts/qudit_msd_phase4/fail_pthread.c (pthread_create -> EAGAIN)",
+  "fail_closed": true,
+  "engines": {
+   "engine_hash": {
+    "returncode": 3,
+    "no_result_line": true,
+    "fail_closed": true
+   },
+   "engine_sort": {
+    "returncode": 3,
+    "no_result_line": true,
+    "fail_closed": true
+   }
+  }
+ },
+ "symmetry_tamper_controls": [
+  {
+   "name": "broken_S_invariance",
+   "description": "Affine translation on RM_5(3,3) that fails to preserve puncture set S",
+   "engine_hash_rc": 2,
+   "engine_sort_rc": 2,
+   "both_rejected": true
+  },
+  {
+   "name": "singular_affine_matrix",
+   "description": "Singular linear map on RM_5(3,3) that is not a bijection on F_5^3",
+   "engine_hash_rc": 2,
+   "engine_sort_rc": 2,
+   "both_rejected": true
+  }
+ ],
+ "scalar_eigenspace_obstruction_controls": [
+  {
+   "space": "RM_7(7,4)",
+   "group": "C_75 x| C_4",
+   "scalar_intersection_order": 3,
+   "max_full_rank_k": 151,
+   "space_dim": 326,
+   "reason": "gcd(75, 6) = 3 introduces F_7^* cube-root scalar subgroup splitting RM_7(7,4) into 3 degree eigenspaces"
+  },
+  {
+   "space": "RM_11(9,3)",
+   "group": "C_95 x| C_3",
+   "scalar_intersection_order": 5,
+   "max_full_rank_k": 95,
+   "space_dim": 220,
+   "reason": "gcd(95, 10) = 5 introduces F_11^* order-5 scalar subgroup capping puncture rank"
+  }
+ ]
+}
